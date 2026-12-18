@@ -1,0 +1,958 @@
+video_id,post_date,post_month,brand,platform,format,hook_type,video_length_sec,views,likes,comments,shares,saves,engagements,engagement_rate,pay_usd,cpm_usd,notes
+SS0913,2026-08-11,2026-08,Imaysellit,Facebook,Talking Head,Untagged,,263,,,,,,,,,Account A
+SS0914,2026-08-11,2026-08,Imaysellit,Instagram,Talking Head,Untagged,,172,,,,,,,,,Account B
+SS0912,2026-08-11,2026-08,Imaysellit,YouTube Shorts,Talking Head,Untagged,,1000,,,,,,,,,Account B
+SS0910,2026-08-12,2026-08,Imaysellit,Facebook,Talking Head,Untagged,,397,,,,,,,,,Account A
+SS0911,2026-08-12,2026-08,Imaysellit,Instagram,Talking Head,Untagged,,250,,,,,,,,,Account B
+SS0909,2026-08-12,2026-08,Imaysellit,YouTube Shorts,Talking Head,Untagged,,831,,,,,,,,,Account B
+SS0907,2026-08-13,2026-08,Imaysellit,Facebook,Talking Head,Tips / Value,,202,,,,,,,,,Account A
+SS0908,2026-08-13,2026-08,Imaysellit,Instagram,Talking Head,Tips / Value,,125,,,,,,,,,Account B
+SS0906,2026-08-13,2026-08,Imaysellit,YouTube Shorts,Talking Head,Untagged,,346,,,,,,,,,Account B
+SS0904,2026-08-14,2026-08,Imaysellit,Facebook,Talking Head,Story / POV,,328,,,,,,,,,Account A
+SS0905,2026-08-14,2026-08,Imaysellit,Instagram,Talking Head,Story / POV,,466,,,,,,,,,Account B
+SS0903,2026-08-14,2026-08,Imaysellit,YouTube Shorts,Talking Head,Untagged,,1100,,,,,,,,,Account B
+SS0800,2026-08-15,2026-08,Bidslam,Facebook,Talking Head,Untagged,,330,,,,,,,4.53,13.727272727272728,Account C
+SS0901,2026-08-15,2026-08,Imaysellit,Facebook,Talking Head,Untagged,,213,,,,,,,,,Account A
+SS0801,2026-08-15,2026-08,Bidslam,Instagram,Talking Head,Untagged,,222,,,,,,,4.53,20.405405405405403,Account D
+SS0902,2026-08-15,2026-08,Imaysellit,Instagram,Talking Head,Untagged,,196,,,,,,,,,Account B
+SS0802,2026-08-15,2026-08,Bidslam,TikTok,Talking Head,Bold Claim,,99,,,,,,,4.53,45.75757575757576,Account E
+SS0799,2026-08-15,2026-08,Bidslam,YouTube Shorts,Talking Head,Untagged,,3700,,,,,,,4.53,1.2243243243243245,Account E
+SS0900,2026-08-15,2026-08,Imaysellit,YouTube Shorts,Talking Head,Story / POV,,738,,,,,,,,,Account B
+SS0792,2026-08-16,2026-08,Bidslam,Facebook,Talking Head,Story / POV,,430,,,,,,,4.53,10.534883720930232,Account C
+SS0796,2026-08-16,2026-08,Bidslam,Facebook,Talking Head,Question / Relatable,,438,,,,,,,4.53,10.342465753424658,Account C
+SS0898,2026-08-16,2026-08,Imaysellit,Facebook,Skit / Story,Story / POV,,309,,,,,,,,,Account A
+SS0793,2026-08-16,2026-08,Bidslam,Instagram,Talking Head,Untagged,,598,,,,,,,4.53,7.575250836120402,Account D
+SS0797,2026-08-16,2026-08,Bidslam,Instagram,Talking Head,Untagged,,2000,,,,,,,4.53,2.265,Account D
+SS0899,2026-08-16,2026-08,Imaysellit,Instagram,Skit / Story,Story / POV,,498,,,,,,,,,Account B
+SS0794,2026-08-16,2026-08,Bidslam,TikTok,Talking Head,Story / POV,,1,,,,,,,4.53,4530.0,Account E
+SS0798,2026-08-16,2026-08,Bidslam,TikTok,Talking Head,Untagged,,259,,,,,,,4.53,17.490347490347492,Account E
+SS0791,2026-08-16,2026-08,Bidslam,YouTube Shorts,Talking Head,Untagged,,1500,,,,,,,4.53,3.02,Account E
+SS0795,2026-08-16,2026-08,Bidslam,YouTube Shorts,Talking Head,Question / Relatable,,1700,,,,,,,4.53,2.6647058823529415,Account E
+SS0897,2026-08-16,2026-08,Imaysellit,YouTube Shorts,Skit / Story,Story / POV,,722,,,,,,,,,Account B
+SS0895,2026-08-17,2026-08,Imaysellit,Facebook,Skit / Story,Story / POV,,227,,,,,,,,,Account A
+SS0896,2026-08-17,2026-08,Imaysellit,Instagram,Skit / Story,Story / POV,,1100,,,,,,,,,Account B
+SS0894,2026-08-17,2026-08,Imaysellit,YouTube Shorts,Skit / Story,Story / POV,,833,,,,,,,,,Account B
+SS0892,2026-08-18,2026-08,Imaysellit,Facebook,Talking Head,Question / Relatable,,269,,,,,,,,,Account A
+SS0893,2026-08-18,2026-08,Imaysellit,Instagram,Talking Head,Question / Relatable,,217,,,,,,,,,Account B
+SS0891,2026-08-18,2026-08,Imaysellit,YouTube Shorts,Talking Head,Bold Claim,,736,,,,,,,,,Account B
+SS0788,2026-08-19,2026-08,Bidslam,Facebook,Talking Head,Untagged,,211,,,,,,,4.53,21.46919431279621,Account C
+SS0888,2026-08-19,2026-08,Imaysellit,Facebook,Talking Head,Tips / Value,,250,,,,,,,,,Account A
+SS0890,2026-08-19,2026-08,Imaysellit,Facebook,Talking Head,Tips / Value,,1,,,,,,,,,Account A
+SS0789,2026-08-19,2026-08,Bidslam,Instagram,Talking Head,Untagged,,150,,,,,,,4.53,30.200000000000003,Account D
+SS0889,2026-08-19,2026-08,Imaysellit,Instagram,Talking Head,Tips / Value,,141,,,,,,,,,Account B
+SS0787,2026-08-19,2026-08,Bidslam,YouTube Shorts,Skit / Story,Story / POV,,1000,,,,,,,4.53,4.53,Account E
+SS0887,2026-08-19,2026-08,Imaysellit,YouTube Shorts,Talking Head,Untagged,,603,,,,,,,,,Account B
+SS0785,2026-08-20,2026-08,Bidslam,Facebook,Talking Head,Discovery (How Did I Not Know),,262,,,,,,,4.53,17.290076335877867,Account C
+SS0885,2026-08-20,2026-08,Imaysellit,Facebook,Talking Head,Story / POV,,379,,,,,,,,,Account A
+SS0786,2026-08-20,2026-08,Bidslam,Instagram,Talking Head,Discovery (How Did I Not Know),,129,,,,,,,4.53,35.116279069767444,Account D
+SS0886,2026-08-20,2026-08,Imaysellit,Instagram,Talking Head,Story / POV,,345,,,,,,,,,Account B
+SS0784,2026-08-20,2026-08,Bidslam,YouTube Shorts,Talking Head,Story / POV,,14,,,,,,,4.53,323.57142857142856,Account E
+SS0884,2026-08-20,2026-08,Imaysellit,YouTube Shorts,Talking Head,Untagged,,1300,,,,,,,,,Account B
+SS0782,2026-08-21,2026-08,Bidslam,Facebook,Talking Head,Story / POV,,321,,,,,,,4.53,14.112149532710282,Account C
+SS0882,2026-08-21,2026-08,Imaysellit,Facebook,Talking Head,Story / POV,,333,,,,,,,,,Account A
+SS0783,2026-08-21,2026-08,Bidslam,Instagram,Talking Head,Story / POV,,128,,,,,,,4.53,35.390625,Account D
+SS0883,2026-08-21,2026-08,Imaysellit,Instagram,Talking Head,Story / POV,,496,,,,,,,,,Account B
+SS0781,2026-08-21,2026-08,Bidslam,YouTube Shorts,Talking Head,Bold Claim,,1100,,,,,,,4.53,4.118181818181818,Account E
+SS0881,2026-08-21,2026-08,Imaysellit,YouTube Shorts,Talking Head,Untagged,,1100,,,,,,,,,Account B
+SS0775,2026-08-22,2026-08,Bidslam,Facebook,Talking Head,Bold Claim,,206,,,,,,,4.53,21.990291262135923,Account C
+SS0778,2026-08-22,2026-08,Bidslam,Facebook,Talking Head,Story / POV,,239,,,,,,,4.53,18.95397489539749,Account C
+SS0879,2026-08-22,2026-08,Imaysellit,Facebook,Talking Head,Bold Claim,,305,,,,,,,,,Account A
+SS0776,2026-08-22,2026-08,Bidslam,Instagram,Talking Head,Bold Claim,,719,,,,,,,4.53,6.300417246175243,Account D
+SS0779,2026-08-22,2026-08,Bidslam,Instagram,Talking Head,Story / POV,,1900,,,,,,,4.53,2.3842105263157896,Account D
+SS0880,2026-08-22,2026-08,Imaysellit,Instagram,Talking Head,Bold Claim,,1400,,,,,,,,,Account B
+SS0774,2026-08-22,2026-08,Bidslam,YouTube Shorts,Talking Head,Bold Claim,,1000,,,,,,,4.53,4.53,Account E
+SS0777,2026-08-22,2026-08,Bidslam,YouTube Shorts,Talking Head,Question / Relatable,,1100,,,,,,,4.53,4.118181818181818,Account E
+SS0878,2026-08-22,2026-08,Imaysellit,YouTube Shorts,Talking Head,Bold Claim,,1200,,,,,,,,,Account B
+SS0767,2026-08-23,2026-08,Bidslam,Facebook,Screen / App Demo,Untagged,,298,,,,,,,4.53,15.201342281879194,Account C
+SS0770,2026-08-23,2026-08,Bidslam,Facebook,Skit / Story,Story / POV,,849,,,,,,,4.53,5.335689045936396,Account C
+SS0876,2026-08-23,2026-08,Imaysellit,Facebook,Talking Head,Untagged,,315,,,,,,,,,Account A
+SS0768,2026-08-23,2026-08,Bidslam,Instagram,Screen / App Demo,Untagged,,1700,,,,,,,4.53,2.6647058823529415,Account D
+SS0771,2026-08-23,2026-08,Bidslam,Instagram,Skit / Story,Story / POV,,147,,,,,,,4.53,30.816326530612248,Account D
+SS0877,2026-08-23,2026-08,Imaysellit,Instagram,Talking Head,Untagged,,1200,,,,,,,,,Account B
+SS0766,2026-08-23,2026-08,Bidslam,YouTube Shorts,Talking Head,Untagged,,1100,,,,,,,4.53,4.118181818181818,Account E
+SS0769,2026-08-23,2026-08,Bidslam,YouTube Shorts,Skit / Story,Story / POV,,1300,,,,,,,4.53,3.4846153846153847,Account E
+SS0875,2026-08-23,2026-08,Imaysellit,YouTube Shorts,Talking Head,Question / Relatable,,1100,,,,,,,,,Account B
+SS0759,2026-08-24,2026-08,Bidslam,Facebook,Talking Head,Bold Claim,,349,,,,,,,4.53,12.979942693409741,Account C
+SS0762,2026-08-24,2026-08,Bidslam,Facebook,Talking Head,Tips / Value,,249,,,,,,,4.53,18.19277108433735,Account C
+SS0873,2026-08-24,2026-08,Imaysellit,Facebook,Talking Head,Question / Relatable,,2,,,,,,,,,Account A
+SS0760,2026-08-24,2026-08,Bidslam,Instagram,Talking Head,Bold Claim,,49,,,,,,,4.53,92.44897959183673,Account D
+SS0763,2026-08-24,2026-08,Bidslam,Instagram,Talking Head,Tips / Value,,221,,,,,,,4.53,20.497737556561088,Account D
+SS0874,2026-08-24,2026-08,Imaysellit,Instagram,Talking Head,Question / Relatable,,1500,,,,,,,,,Account B
+SS0758,2026-08-24,2026-08,Bidslam,YouTube Shorts,Talking Head,Discovery (How Did I Not Know),,1300,,,,,,,4.53,3.4846153846153847,Account E
+SS0761,2026-08-24,2026-08,Bidslam,YouTube Shorts,Talking Head,Tips / Value,,1200,,,,,,,4.53,3.7750000000000004,Account E
+SS0872,2026-08-24,2026-08,Imaysellit,YouTube Shorts,Talking Head,Story / POV,,1200,,,,,,,,,Account B
+SS0753,2026-08-25,2026-08,Bidslam,Facebook,Talking Head,Untagged,,157,,,,,,,4.53,28.85350318471338,Account C
+SS0756,2026-08-25,2026-08,Bidslam,Facebook,Screen / App Demo,Bold Claim,,226,,,,,,,4.53,20.04424778761062,Account C
+SS0870,2026-08-25,2026-08,Imaysellit,Facebook,Talking Head,Question / Relatable,,325,,,,,,,,,Account A
+SS0754,2026-08-25,2026-08,Bidslam,Instagram,Talking Head,Untagged,,225,,,,,,,4.53,20.133333333333333,Account D
+SS0757,2026-08-25,2026-08,Bidslam,Instagram,Screen / App Demo,Bold Claim,,67600,,,,,,,4.53,0.06701183431952663,Account D
+SS0871,2026-08-25,2026-08,Imaysellit,Instagram,Talking Head,Question / Relatable,,232,,,,,,,,,Account B
+SS0752,2026-08-25,2026-08,Bidslam,YouTube Shorts,Talking Head,Untagged,,1300,,,,,,,4.53,3.4846153846153847,Account E
+SS0755,2026-08-25,2026-08,Bidslam,YouTube Shorts,Talking Head,Untagged,,1200,,,,,,,4.53,3.7750000000000004,Account E
+SS0869,2026-08-25,2026-08,Imaysellit,YouTube Shorts,Talking Head,Question / Relatable,,1200,,,,,,,,,Account B
+SS0743,2026-08-26,2026-08,Bidslam,Facebook,Skit / Story,Bold Claim,,240,,,,,,,4.53,18.875,Account C
+SS0746,2026-08-26,2026-08,Bidslam,Facebook,Screen / App Demo,Untagged,,254,,,,,,,4.53,17.83464566929134,Account C
+SS0867,2026-08-26,2026-08,Imaysellit,Facebook,Skit / Story,Question / Relatable,,342,,,,,,,,,Account A
+SS0744,2026-08-26,2026-08,Bidslam,Instagram,Skit / Story,Bold Claim,,2000,,,,,,,4.53,2.265,Account D
+SS0747,2026-08-26,2026-08,Bidslam,Instagram,Screen / App Demo,Untagged,,1600,,,,,,,4.53,2.83125,Account D
+SS0868,2026-08-26,2026-08,Imaysellit,Instagram,Skit / Story,Question / Relatable,,1600,,,,,,,,,Account B
+SS0742,2026-08-26,2026-08,Bidslam,YouTube Shorts,Talking Head,Untagged,,1200,,,,,,,4.53,3.7750000000000004,Account E
+SS0745,2026-08-26,2026-08,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,1500,,,,,,,4.53,3.02,Account E
+SS0866,2026-08-26,2026-08,Imaysellit,YouTube Shorts,Talking Head,Story / POV,,22,,,,,,,,,Account B
+SS0735,2026-08-27,2026-08,Bidslam,Facebook,Skit / Story,Story / POV,,2100,,,,,,,4.53,2.1571428571428575,Account C
+SS0738,2026-08-27,2026-08,Bidslam,Facebook,Skit / Story,Bold Claim,,227,,,,,,,4.53,19.955947136563875,Account C
+SS0864,2026-08-27,2026-08,Imaysellit,Facebook,Talking Head,Untagged,,220,,,,,,,,,Account A
+SS0736,2026-08-27,2026-08,Bidslam,Instagram,Skit / Story,Story / POV,,7700,,,,,,,4.53,0.5883116883116883,Account D
+SS0739,2026-08-27,2026-08,Bidslam,Instagram,Skit / Story,Bold Claim,,277,,,,,,,4.53,16.353790613718413,Account D
+SS0865,2026-08-27,2026-08,Imaysellit,Instagram,Talking Head,Untagged,,1500,,,,,,,,,Account B
+SS0734,2026-08-27,2026-08,Bidslam,YouTube Shorts,Skit / Story,Story / POV,,1600,,,,,,,4.53,2.83125,Account E
+SS0737,2026-08-27,2026-08,Bidslam,YouTube Shorts,Talking Head,Bold Claim,,1100,,,,,,,4.53,4.118181818181818,Account E
+SS0863,2026-08-27,2026-08,Imaysellit,YouTube Shorts,Talking Head,Bold Claim,,1300,,,,,,,,,Account B
+SS0729,2026-08-28,2026-08,Bidslam,Facebook,Skit / Story,Story / POV,,201,,,,,,,4.53,22.537313432835823,Account C
+SS0732,2026-08-28,2026-08,Bidslam,Facebook,Skit / Story,Story / POV,,212,,,,,,,4.53,21.367924528301888,Account C
+SS0861,2026-08-28,2026-08,Imaysellit,Facebook,Talking Head,Question / Relatable,,239,,,,,,,,,Account A
+SS0730,2026-08-28,2026-08,Bidslam,Instagram,Skit / Story,Story / POV,,1000,,,,,,,4.53,4.53,Account D
+SS0733,2026-08-28,2026-08,Bidslam,Instagram,Skit / Story,Story / POV,,3400,,,,,,,4.53,1.3323529411764707,Account D
+SS0862,2026-08-28,2026-08,Imaysellit,Instagram,Talking Head,Question / Relatable,,208,,,,,,,,,Account B
+SS0728,2026-08-28,2026-08,Bidslam,YouTube Shorts,Talking Head,Untagged,,1100,,,,,,,4.53,4.118181818181818,Account E
+SS0731,2026-08-28,2026-08,Bidslam,YouTube Shorts,Skit / Story,Story / POV,,1200,,,,,,,4.53,3.7750000000000004,Account E
+SS0860,2026-08-28,2026-08,Imaysellit,YouTube Shorts,Talking Head,Bold Claim,,994,,,,,,,,,Account B
+SS0723,2026-08-29,2026-08,Bidslam,Facebook,Talking Head,Clip Commentary,,232,,,,,,,4.53,19.52586206896552,Account C
+SS0726,2026-08-29,2026-08,Bidslam,Facebook,Talking Head,Untagged,,208,,,,,,,4.53,21.778846153846157,Account C
+SS0858,2026-08-29,2026-08,Imaysellit,Facebook,Talking Head,Bold Claim,,2,,,,,,,,,Account A
+SS0724,2026-08-29,2026-08,Bidslam,Instagram,Talking Head,Clip Commentary,,301,,,,,,,4.53,15.04983388704319,Account D
+SS0727,2026-08-29,2026-08,Bidslam,Instagram,Talking Head,Untagged,,454,,,,,,,4.53,9.977973568281937,Account D
+SS0859,2026-08-29,2026-08,Imaysellit,Instagram,Talking Head,Bold Claim,,1300,,,,,,,,,Account B
+SS0722,2026-08-29,2026-08,Bidslam,YouTube Shorts,Skit / Story,Clip Commentary,,1200,,,,,,,4.53,3.7750000000000004,Account E
+SS0725,2026-08-29,2026-08,Bidslam,YouTube Shorts,Talking Head,Question / Relatable,,1100,,,,,,,4.53,4.118181818181818,Account E
+SS0857,2026-08-29,2026-08,Imaysellit,YouTube Shorts,Talking Head,Story / POV,,1100,,,,,,,,,Account B
+SS0717,2026-08-30,2026-08,Bidslam,Facebook,Talking Head,15-Second Promise,,235,,,,,,,4.53,19.27659574468085,Account C
+SS0720,2026-08-30,2026-08,Bidslam,Facebook,Screen / App Demo,Bold Claim,,213,,,,,,,4.53,21.267605633802816,Account C
+SS0855,2026-08-30,2026-08,Imaysellit,Facebook,Skit / Story,Story / POV,,214,,,,,,,,,Account A
+SS0718,2026-08-30,2026-08,Bidslam,Instagram,Talking Head,15-Second Promise,,1600,,,,,,,4.53,2.83125,Account D
+SS0721,2026-08-30,2026-08,Bidslam,Instagram,Screen / App Demo,Bold Claim,,1400,,,,,,,4.53,3.2357142857142858,Account D
+SS0856,2026-08-30,2026-08,Imaysellit,Instagram,Skit / Story,Story / POV,,748,,,,,,,,,Account B
+SS0716,2026-08-30,2026-08,Bidslam,YouTube Shorts,Talking Head,15-Second Promise,,1100,,,,,,,4.53,4.118181818181818,Account E
+SS0854,2026-08-30,2026-08,Imaysellit,YouTube Shorts,Talking Head,Story / POV,,1100,,,,,,,,,Account B
+SS0711,2026-08-31,2026-08,Bidslam,Facebook,Talking Head,15-Second Promise,,324,,,,,,,4.53,13.981481481481483,Account C
+SS0714,2026-08-31,2026-08,Bidslam,Facebook,Skit / Story,Story / POV,,219,,,,,,,4.53,20.684931506849317,Account C
+SS0852,2026-08-31,2026-08,Imaysellit,Facebook,Skit / Story,Story / POV,,1,,,,,,,,,Account A
+SS0712,2026-08-31,2026-08,Bidslam,Instagram,Talking Head,15-Second Promise,,427,,,,,,,4.53,10.608899297423887,Account D
+SS0715,2026-08-31,2026-08,Bidslam,Instagram,Skit / Story,Story / POV,,650,,,,,,,4.53,6.969230769230769,Account D
+SS0853,2026-08-31,2026-08,Imaysellit,Instagram,Skit / Story,Story / POV,,1500,,,,,,,,,Account B
+SS0710,2026-08-31,2026-08,Bidslam,YouTube Shorts,Talking Head,15-Second Promise,,914,,,,,,,4.53,4.956236323851204,Account E
+SS0713,2026-08-31,2026-08,Bidslam,YouTube Shorts,Skit / Story,Bold Claim,,276,,,,,,,4.53,16.41304347826087,Account E
+SS0851,2026-08-31,2026-08,Imaysellit,YouTube Shorts,Skit / Story,Story / POV,,1400,,,,,,,,,Account B
+SS0708,2026-09-01,2026-09,Bidslam,Facebook,Talking Head,Bold Claim,,216,,,,,,,4.53,20.97222222222222,Account C
+SS0849,2026-09-01,2026-09,Imaysellit,Facebook,Skit / Story,Story / POV,,338,,,,,,,,,Account A
+SS0709,2026-09-01,2026-09,Bidslam,Instagram,Talking Head,Bold Claim,,229,,,,,,,4.53,19.78165938864629,Account D
+SS0850,2026-09-01,2026-09,Imaysellit,Instagram,Skit / Story,Story / POV,,174,,,,,,,,,Account B
+SS0707,2026-09-01,2026-09,Bidslam,YouTube Shorts,Talking Head,Bold Claim,,958,,,,,,,4.53,4.728601252609603,Account E
+SS0848,2026-09-01,2026-09,Imaysellit,YouTube Shorts,Talking Head,Untagged,,1100,,,,,,,,,Account B
+SS0702,2026-09-02,2026-09,Bidslam,Facebook,Screen / App Demo,Bold Claim,,5300,,,,,,,4.53,0.8547169811320755,Account C
+SS0705,2026-09-02,2026-09,Bidslam,Facebook,Screen / App Demo,Bold Claim,,361,,,,,,,4.53,12.54847645429363,Account C
+SS0846,2026-09-02,2026-09,Imaysellit,Facebook,Skit / Story,Story / POV,,223,,,,,,,,,Account A
+SS0703,2026-09-02,2026-09,Bidslam,Instagram,Screen / App Demo,Bold Claim,,3900,,,,,,,4.53,1.1615384615384616,Account D
+SS0706,2026-09-02,2026-09,Bidslam,Instagram,Screen / App Demo,Bold Claim,,1800,,,,,,,4.53,2.5166666666666666,Account D
+SS0847,2026-09-02,2026-09,Imaysellit,Instagram,Skit / Story,Story / POV,,250,,,,,,,,,Account B
+SS0701,2026-09-02,2026-09,Bidslam,YouTube Shorts,Talking Head,Bold Claim,,1200,,,,,,,4.53,3.7750000000000004,Account E
+SS0704,2026-09-02,2026-09,Bidslam,YouTube Shorts,Talking Head,Untagged,,994,,,,,,,4.53,4.557344064386318,Account E
+SS0845,2026-09-02,2026-09,Imaysellit,YouTube Shorts,Talking Head,Untagged,,1400,,,,,,,,,Account B
+SS0693,2026-09-03,2026-09,Bidslam,Facebook,Talking Head,Bold Claim,,168,,,,,,,4.53,26.964285714285715,Account C
+SS0696,2026-09-03,2026-09,Bidslam,Facebook,Screen / App Demo,Bold Claim,,1100,,,,,,,4.53,4.118181818181818,Account C
+SS0699,2026-09-03,2026-09,Bidslam,Facebook,Talking Head,Tips / Value,,252,,,,,,,4.53,17.976190476190474,Account C
+SS0843,2026-09-03,2026-09,Imaysellit,Facebook,Skit / Story,Story / POV,,275,,,,,,,,,Account A
+SS0694,2026-09-03,2026-09,Bidslam,Instagram,Talking Head,Bold Claim,,187,,,,,,,4.53,24.224598930481285,Account D
+SS0697,2026-09-03,2026-09,Bidslam,Instagram,Screen / App Demo,Bold Claim,,2500,,,,,,,4.53,1.812,Account D
+SS0700,2026-09-03,2026-09,Bidslam,Instagram,Talking Head,Tips / Value,,373,,,,,,,4.53,12.144772117962468,Account D
+SS0844,2026-09-03,2026-09,Imaysellit,Instagram,Skit / Story,Story / POV,,1100,,,,,,,,,Account B
+SS0692,2026-09-03,2026-09,Bidslam,YouTube Shorts,Talking Head,Untagged,,873,,,,,,,4.53,5.189003436426117,Account E
+SS0695,2026-09-03,2026-09,Bidslam,YouTube Shorts,Talking Head,Bold Claim,,1300,,,,,,,4.53,3.4846153846153847,Account E
+SS0698,2026-09-03,2026-09,Bidslam,YouTube Shorts,Talking Head,Bold Claim,,1000,,,,,,,4.53,4.53,Account E
+SS0842,2026-09-03,2026-09,Imaysellit,YouTube Shorts,Talking Head,Untagged,,1000,,,,,,,,,Account B
+SS0687,2026-09-04,2026-09,Bidslam,Facebook,Screen / App Demo,Bold Claim,,288,,,,,,,4.53,15.72916666666667,Account C
+SS0690,2026-09-04,2026-09,Bidslam,Facebook,Screen / App Demo,Story / POV,,208,,,,,,,4.53,21.778846153846157,Account C
+SS0840,2026-09-04,2026-09,Imaysellit,Facebook,Skit / Story,Story / POV,,222,,,,,,,,,Account A
+SS0688,2026-09-04,2026-09,Bidslam,Instagram,Screen / App Demo,Bold Claim,,256,,,,,,,4.53,17.6953125,Account D
+SS0691,2026-09-04,2026-09,Bidslam,Instagram,Screen / App Demo,Story / POV,,242,,,,,,,4.53,18.71900826446281,Account D
+SS0841,2026-09-04,2026-09,Imaysellit,Instagram,Skit / Story,Story / POV,,1300,,,,,,,,,Account B
+SS0686,2026-09-04,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,282,,,,,,,4.53,16.063829787234045,Account E
+SS0689,2026-09-04,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Untagged,,1000,,,,,,,4.53,4.53,Account E
+SS0839,2026-09-04,2026-09,Imaysellit,YouTube Shorts,Talking Head,Untagged,,1100,,,,,,,,,Account B
+SS0662,2026-09-05,2026-09,Bidslam,Facebook,Screen / App Demo,Bold Claim,,219,,,,,,,4.53,20.684931506849317,Account C
+SS0684,2026-09-05,2026-09,Bidslam,Facebook,Screen / App Demo,Bold Claim,,217,,,,,,,4.53,20.87557603686636,Account C
+SS0837,2026-09-05,2026-09,Imaysellit,Facebook,Talking Head,Untagged,,227,,,,,,,,,Account A
+SS0663,2026-09-05,2026-09,Bidslam,Instagram,Screen / App Demo,Bold Claim,,1700,,,,,,,4.53,2.6647058823529415,Account D
+SS0685,2026-09-05,2026-09,Bidslam,Instagram,Screen / App Demo,Bold Claim,,365,,,,,,,4.53,12.41095890410959,Account D
+SS0838,2026-09-05,2026-09,Imaysellit,Instagram,Talking Head,Untagged,,1500,,,,,,,,,Account B
+SS0683,2026-09-05,2026-09,Bidslam,YouTube Shorts,Talking Head,15-Second Promise,,1000,,,,,,,4.53,4.53,Account E
+SS0836,2026-09-05,2026-09,Imaysellit,YouTube Shorts,Skit / Story,Story / POV,,1300,,,,,,,,,Account B
+SS0655,2026-09-06,2026-09,Bidslam,Facebook,Skit / Story,Bold Claim,,221,,,,,,,4.53,20.497737556561088,Account C
+SS0659,2026-09-06,2026-09,Bidslam,Facebook,Talking Head,15-Second Promise,,362,,,,,,,4.53,12.513812154696133,Account C
+SS0834,2026-09-06,2026-09,Imaysellit,Facebook,Talking Head,Untagged,,431,,,,,,,,,Account A
+SS0656,2026-09-06,2026-09,Bidslam,Instagram,Skit / Story,Bold Claim,,2400,,,,,,,4.53,1.8875000000000002,Account D
+SS0660,2026-09-06,2026-09,Bidslam,Instagram,Talking Head,15-Second Promise,,1600,,,,,,,4.53,2.83125,Account D
+SS0835,2026-09-06,2026-09,Imaysellit,Instagram,Talking Head,Untagged,,1100,,,,,,,,,Account B
+SS0654,2026-09-06,2026-09,Bidslam,YouTube Shorts,Talking Head,Bold Claim,,84,,,,,,,4.53,53.92857142857143,Account E
+SS0658,2026-09-06,2026-09,Bidslam,YouTube Shorts,Talking Head,15-Second Promise,,919,,,,,,,4.53,4.929270946681176,Account E
+SS0661,2026-09-06,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,199,,,,,,,4.53,22.763819095477388,Account E
+SS0833,2026-09-06,2026-09,Imaysellit,YouTube Shorts,Talking Head,Untagged,,939,,,,,,,,,Account B
+SS0647,2026-09-07,2026-09,Bidslam,Facebook,Screen / App Demo,Bold Claim,,216,,,,,,,4.53,20.97222222222222,Account C
+SS0831,2026-09-07,2026-09,Imaysellit,Facebook,Screen / App Demo,Tips / Value,,310,,,,,,,,,Account A
+SS0648,2026-09-07,2026-09,Bidslam,Instagram,Screen / App Demo,Bold Claim,,1500,,,,,,,4.53,3.02,Account D
+SS0651,2026-09-07,2026-09,Bidslam,Instagram,Talking Head,15-Second Promise,,279,,,,,,,4.53,16.236559139784948,Account D
+SS0832,2026-09-07,2026-09,Imaysellit,Instagram,Screen / App Demo,Tips / Value,,213,,,,,,,,,Account B
+SS0646,2026-09-07,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Untagged,,107,,,,,,,4.53,42.33644859813084,Account E
+SS0649,2026-09-07,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,703,,,,,,,4.53,6.443812233285918,Account E
+SS0830,2026-09-07,2026-09,Imaysellit,YouTube Shorts,Screen / App Demo,Bold Claim,,1000,,,,,,,,,Account B
+SS0641,2026-09-08,2026-09,Bidslam,Facebook,Screen / App Demo,15-Second Promise,,416,,,,,,,4.53,10.889423076923078,Account C
+SS0644,2026-09-08,2026-09,Bidslam,Facebook,Talking Head,Untagged,,225,,,,,,,4.53,20.133333333333333,Account C
+SS0828,2026-09-08,2026-09,Imaysellit,Facebook,Screen / App Demo,Untagged,,254,,,,,,,,,Account A
+SS0642,2026-09-08,2026-09,Bidslam,Instagram,Screen / App Demo,15-Second Promise,,477,,,,,,,4.53,9.49685534591195,Account D
+SS0645,2026-09-08,2026-09,Bidslam,Instagram,Talking Head,Untagged,,1500,,,,,,,4.53,3.02,Account D
+SS0829,2026-09-08,2026-09,Imaysellit,Instagram,Screen / App Demo,Untagged,,121,,,,,,,,,Account B
+SS0640,2026-09-08,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,1000,,,,,,,4.53,4.53,Account E
+SS0643,2026-09-08,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,221,,,,,,,4.53,20.497737556561088,Account E
+SS0827,2026-09-08,2026-09,Imaysellit,YouTube Shorts,Screen / App Demo,Bold Claim,,1000,,,,,,,,,Account B
+SS0631,2026-09-09,2026-09,Bidslam,Facebook,Screen / App Demo,Bold Claim,,207,,,,,,,4.53,21.884057971014492,Account C
+SS0634,2026-09-09,2026-09,Bidslam,Facebook,Screen / App Demo,Untagged,,224,,,,,,,4.53,20.223214285714285,Account C
+SS0825,2026-09-09,2026-09,Imaysellit,Facebook,Skit / Story,Story / POV,,279,,,,,,,,,Account A
+SS0632,2026-09-09,2026-09,Bidslam,Instagram,Screen / App Demo,Bold Claim,,143,,,,,,,4.53,31.67832167832168,Account D
+SS0635,2026-09-09,2026-09,Bidslam,Instagram,Screen / App Demo,Untagged,,609,,,,,,,4.53,7.4384236453201975,Account D
+SS0826,2026-09-09,2026-09,Imaysellit,Instagram,Skit / Story,Story / POV,,204,,,,,,,,,Account B
+SS0633,2026-09-09,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,929,,,,,,,4.53,4.876210979547901,Account E
+SS0824,2026-09-09,2026-09,Imaysellit,YouTube Shorts,Screen / App Demo,Bold Claim,,1200,,,,,,,,,Account B
+SS0626,2026-09-10,2026-09,Bidslam,Facebook,Screen / App Demo,Bold Claim,,205,,,,,,,4.53,22.09756097560976,Account C
+SS0629,2026-09-10,2026-09,Bidslam,Facebook,Skit / Story,Story / POV,,221,,,,,,,4.53,20.497737556561088,Account C
+SS0627,2026-09-10,2026-09,Bidslam,Instagram,Screen / App Demo,Bold Claim,,967,,,,,,,4.53,4.68459152016546,Account D
+SS0630,2026-09-10,2026-09,Bidslam,Instagram,Skit / Story,Story / POV,,192,,,,,,,4.53,23.59375,Account D
+SS0823,2026-09-10,2026-09,Imaysellit,Instagram,Screen / App Demo,Bold Claim,,526,,,,,,,,,Account B
+SS0625,2026-09-10,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,1100,,,,,,,4.53,4.118181818181818,Account E
+SS0628,2026-09-10,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,1000,,,,,,,4.53,4.53,Account E
+SS0821,2026-09-10,2026-09,Imaysellit,YouTube Shorts,Screen / App Demo,Bold Claim,,1,,,,,,,,,Account B
+SS0616,2026-09-11,2026-09,Bidslam,Facebook,Talking Head,15-Second Promise,,216,,,,,,,4.53,20.97222222222222,Account C
+SS0619,2026-09-11,2026-09,Bidslam,Facebook,Skit / Story,Untagged,,194,,,,,,,4.53,23.350515463917528,Account C
+SS0819,2026-09-11,2026-09,Imaysellit,Facebook,Screen / App Demo,Bold Claim,,294,,,,,,,,,Account A
+SS0617,2026-09-11,2026-09,Bidslam,Instagram,Talking Head,Untagged,,767,,,,,,,4.53,5.9061277705345505,Account D
+SS0620,2026-09-11,2026-09,Bidslam,Instagram,Talking Head,Untagged,,1600,,,,,,,4.53,2.83125,Account D
+SS0820,2026-09-11,2026-09,Imaysellit,Instagram,Screen / App Demo,Bold Claim,,147,,,,,,,,,Account B
+SS0615,2026-09-11,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Story / POV,,1100,,,,,,,4.53,4.118181818181818,Account E
+SS0618,2026-09-11,2026-09,Bidslam,YouTube Shorts,Talking Head,Bold Claim,,964,,,,,,,4.53,4.699170124481328,Account E
+SS0818,2026-09-11,2026-09,Imaysellit,YouTube Shorts,Screen / App Demo,Question / Relatable,,582,,,,,,,,,Account B
+SS0610,2026-09-12,2026-09,Bidslam,Facebook,Screen / App Demo,Bold Claim,,1400,,,,,,,4.53,3.2357142857142858,Account C
+SS0613,2026-09-12,2026-09,Bidslam,Facebook,Talking Head,Discovery (How Did I Not Know),,222,,,,,,,4.53,20.405405405405403,Account C
+SS0816,2026-09-12,2026-09,Imaysellit,Facebook,Talking Head,Question / Relatable,,308,,,,,,,,,Account A
+SS0611,2026-09-12,2026-09,Bidslam,Instagram,Screen / App Demo,Bold Claim,,19400,,,,,,,4.53,0.2335051546391753,Account D
+SS0614,2026-09-12,2026-09,Bidslam,Instagram,Talking Head,Untagged,,323,,,,,,,4.53,14.024767801857585,Account D
+SS0817,2026-09-12,2026-09,Imaysellit,Instagram,Talking Head,Question / Relatable,,450,,,,,,,,,Account B
+SS0609,2026-09-12,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Question / Relatable,,1300,,,,,,,4.53,3.4846153846153847,Account E
+SS0612,2026-09-12,2026-09,Bidslam,YouTube Shorts,Talking Head,Bold Claim,,1200,,,,,,,4.53,3.7750000000000004,Account E
+SS0815,2026-09-12,2026-09,Imaysellit,YouTube Shorts,Talking Head,Bold Claim,,1100,,,,,,,,,Account B
+SS0600,2026-09-13,2026-09,Bidslam,Facebook,Screen / App Demo,Bold Claim,,304,,,,,,,4.53,14.901315789473685,Account C
+SS0603,2026-09-13,2026-09,Bidslam,Facebook,Talking Head,15-Second Promise,,187,,,,,,,4.53,24.224598930481285,Account C
+SS0813,2026-09-13,2026-09,Imaysellit,Facebook,Talking Head,Untagged,,244,,,,,,,,,Account A
+SS0601,2026-09-13,2026-09,Bidslam,Instagram,Screen / App Demo,Bold Claim,,1400,,,,,,,4.53,3.2357142857142858,Account D
+SS0604,2026-09-13,2026-09,Bidslam,Instagram,Talking Head,Untagged,,313,,,,,,,4.53,14.472843450479235,Account D
+SS0814,2026-09-13,2026-09,Imaysellit,Instagram,Talking Head,Untagged,,1600,,,,,,,,,Account B
+SS0599,2026-09-13,2026-09,Bidslam,YouTube Shorts,Talking Head,Untagged,,1000,,,,,,,4.53,4.53,Account E
+SS0602,2026-09-13,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,1100,,,,,,,4.53,4.118181818181818,Account E
+SS0812,2026-09-13,2026-09,Imaysellit,YouTube Shorts,Talking Head,Untagged,,1100,,,,,,,,,Account B
+SS0591,2026-09-14,2026-09,Bidslam,Facebook,Screen / App Demo,Bold Claim,,205,,,,,,,4.53,22.09756097560976,Account C
+SS0595,2026-09-14,2026-09,Bidslam,Facebook,Skit / Story,15-Second Promise,,334,,,,,,,4.53,13.562874251497007,Account C
+SS0810,2026-09-14,2026-09,Imaysellit,Facebook,Talking Head,Untagged,,298,,,,,,,,,Account A
+SS0592,2026-09-14,2026-09,Bidslam,Instagram,Screen / App Demo,Bold Claim,,1700,,,,,,,4.53,2.6647058823529415,Account D
+SS0596,2026-09-14,2026-09,Bidslam,Instagram,Skit / Story,15-Second Promise,,1400,,,,,,,4.53,3.2357142857142858,Account D
+SS0811,2026-09-14,2026-09,Imaysellit,Instagram,Talking Head,Untagged,,2100,,,,,,,,,Account B
+SS0590,2026-09-14,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,1000,,,,,,,4.53,4.53,Account E
+SS0594,2026-09-14,2026-09,Bidslam,YouTube Shorts,Talking Head,15-Second Promise,,967,,,,,,,4.53,4.68459152016546,Account E
+SS0809,2026-09-14,2026-09,Imaysellit,YouTube Shorts,Screen / App Demo,Untagged,,1400,,,,,,,,,Account B
+SS0584,2026-09-15,2026-09,Bidslam,Facebook,Screen / App Demo,15-Second Promise,,187,,,,,,,4.53,24.224598930481285,Account C
+SS0587,2026-09-15,2026-09,Bidslam,Facebook,Screen / App Demo,Bold Claim,,108,,,,,,,4.53,41.94444444444444,Account C
+SS0807,2026-09-15,2026-09,Imaysellit,Facebook,Talking Head,Question / Relatable,,236,,,,,,,,,Account A
+SS0585,2026-09-15,2026-09,Bidslam,Instagram,Screen / App Demo,15-Second Promise,,2800,,,,,,,4.53,1.6178571428571429,Account D
+SS0588,2026-09-15,2026-09,Bidslam,Instagram,Screen / App Demo,Bold Claim,,6200,,,,,,,4.53,0.7306451612903226,Account D
+SS0808,2026-09-15,2026-09,Imaysellit,Instagram,Talking Head,Question / Relatable,,287,,,,,,,,,Account B
+SS0583,2026-09-15,2026-09,Bidslam,YouTube Shorts,Talking Head,15-Second Promise,,933,,,,,,,4.53,4.855305466237942,Account E
+SS0586,2026-09-15,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Story / POV,,1400,,,,,,,4.53,3.2357142857142858,Account E
+SS0806,2026-09-15,2026-09,Imaysellit,YouTube Shorts,Talking Head,Untagged,,1500,,,,,,,,,Account B
+SS0578,2026-09-16,2026-09,Bidslam,Facebook,Screen / App Demo,Untagged,,181,,,,,,,4.53,25.027624309392266,Account C
+SS0581,2026-09-16,2026-09,Bidslam,Facebook,Screen / App Demo,Bold Claim,,210,,,,,,,4.53,21.571428571428573,Account C
+SS0804,2026-09-16,2026-09,Imaysellit,Facebook,Talking Head,Tips / Value,,238,,,,,,,,,Account A
+SS0579,2026-09-16,2026-09,Bidslam,Instagram,Screen / App Demo,Untagged,,3100,,,,,,,4.53,1.4612903225806453,Account D
+SS0582,2026-09-16,2026-09,Bidslam,Instagram,Screen / App Demo,Bold Claim,,2100,,,,,,,4.53,2.1571428571428575,Account D
+SS0805,2026-09-16,2026-09,Imaysellit,Instagram,Talking Head,Tips / Value,,138,,,,,,,,,Account B
+SS0577,2026-09-16,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,1000,,,,,,,4.53,4.53,Account E
+SS0580,2026-09-16,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,1100,,,,,,,4.53,4.118181818181818,Account E
+SS0803,2026-09-16,2026-09,Imaysellit,YouTube Shorts,Talking Head,Tips / Value,,120,,,,,,,,,Account B
+SS0568,2026-09-17,2026-09,Bidslam,Facebook,Skit / Story,Story / POV,,181,,,,,,,4.53,25.027624309392266,Account C
+SS0575,2026-09-17,2026-09,Bidslam,Facebook,Screen / App Demo,Bold Claim,,243,,,,,,,4.53,18.641975308641975,Account C
+SS0569,2026-09-17,2026-09,Bidslam,Instagram,Skit / Story,Story / POV,,2000,,,,,,,4.53,2.265,Account D
+SS0576,2026-09-17,2026-09,Bidslam,Instagram,Screen / App Demo,Bold Claim,,6700,,,,,,,4.53,0.6761194029850747,Account D
+SS0570,2026-09-17,2026-09,Bidslam,TikTok,Talking Head,Untagged,,4,,,,,,,4.53,1132.5,Account E
+SS0571,2026-09-17,2026-09,Bidslam,TikTok,Talking Head,Untagged,,7,,,,,,,4.53,647.1428571428571,Account E
+SS0567,2026-09-17,2026-09,Bidslam,YouTube Shorts,Skit / Story,Story / POV,,1100,,,,,,,4.53,4.118181818181818,Account E
+SS0574,2026-09-17,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,175,,,,,,,4.53,25.885714285714286,Account E
+SS0562,2026-09-18,2026-09,Bidslam,Facebook,Screen / App Demo,Untagged,,217,,,,,,,4.53,20.87557603686636,Account C
+SS0565,2026-09-18,2026-09,Bidslam,Facebook,Screen / App Demo,Untagged,,250,,,,,,,4.53,18.12,Account C
+SS0563,2026-09-18,2026-09,Bidslam,Instagram,Screen / App Demo,Untagged,,1800,,,,,,,4.53,2.5166666666666666,Account D
+SS0566,2026-09-18,2026-09,Bidslam,Instagram,Screen / App Demo,Untagged,,427,,,,,,,4.53,10.608899297423887,Account D
+SS0561,2026-09-18,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Untagged,,980,,,,,,,4.53,4.622448979591836,Account E
+SS0564,2026-09-18,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Untagged,,6,,,,,,,4.53,755.0,Account E
+SS0554,2026-09-19,2026-09,Bidslam,Facebook,Screen / App Demo,Bold Claim,,231,,,,,,,4.53,19.610389610389614,Account C
+SS0556,2026-09-19,2026-09,Bidslam,Facebook,Talking Head,Discovery (How Did I Not Know),,288,,,,,,,4.53,15.72916666666667,Account C
+SS0555,2026-09-19,2026-09,Bidslam,Instagram,Screen / App Demo,Bold Claim,,3200,,,,,,,4.53,1.415625,Account D
+SS0557,2026-09-19,2026-09,Bidslam,Instagram,Talking Head,Discovery (How Did I Not Know),,1400,,,,,,,4.53,3.2357142857142858,Account D
+SS0560,2026-09-19,2026-09,Bidslam,Instagram,Talking Head,Discovery (How Did I Not Know),,3,,,,,,,4.53,1510.0,Account D
+SS0553,2026-09-19,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,1000,,,,,,,4.53,4.53,Account E
+SS0548,2026-09-20,2026-09,Bidslam,Facebook,Screen / App Demo,Bold Claim,,131,,,,,,,4.53,34.580152671755734,Account C
+SS0551,2026-09-20,2026-09,Bidslam,Facebook,Screen / App Demo,Untagged,,241,,,,,,,4.53,18.796680497925312,Account C
+SS0549,2026-09-20,2026-09,Bidslam,Instagram,Screen / App Demo,Bold Claim,,1700,,,,,,,4.53,2.6647058823529415,Account D
+SS0552,2026-09-20,2026-09,Bidslam,Instagram,Screen / App Demo,Untagged,,1900,,,,,,,4.53,2.3842105263157896,Account D
+SS0547,2026-09-20,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Untagged,,947,,,,,,,4.53,4.783526927138332,Account E
+SS0550,2026-09-20,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Untagged,,945,,,,,,,4.53,4.7936507936507935,Account E
+SS0542,2026-09-21,2026-09,Bidslam,Facebook,Screen / App Demo,Bold Claim,,151,,,,,,,4.53,30.000000000000004,Account C
+SS0545,2026-09-21,2026-09,Bidslam,Facebook,Talking Head,Discovery (How Did I Not Know),,272,,,,,,,4.53,16.654411764705884,Account C
+SS0543,2026-09-21,2026-09,Bidslam,Instagram,Screen / App Demo,Bold Claim,,2200,,,,,,,4.53,2.059090909090909,Account D
+SS0546,2026-09-21,2026-09,Bidslam,Instagram,Talking Head,Discovery (How Did I Not Know),,2700,,,,,,,4.53,1.6777777777777778,Account D
+SS0544,2026-09-21,2026-09,Bidslam,YouTube Shorts,Talking Head,Discovery (How Did I Not Know),,1000,,,,,,,4.53,4.53,Account E
+SS0536,2026-09-22,2026-09,Bidslam,Facebook,Skit / Story,Bold Claim,,39,,,,,,,4.53,116.15384615384616,Account C
+SS0539,2026-09-22,2026-09,Bidslam,Facebook,Screen / App Demo,15-Second Promise,,249,,,,,,,4.53,18.19277108433735,Account C
+SS0537,2026-09-22,2026-09,Bidslam,Instagram,Skit / Story,Bold Claim,,2000,,,,,,,4.53,2.265,Account D
+SS0540,2026-09-22,2026-09,Bidslam,Instagram,Screen / App Demo,15-Second Promise,,335,,,,,,,4.53,13.522388059701493,Account D
+SS0535,2026-09-22,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,925,,,,,,,4.53,4.897297297297298,Account E
+SS0538,2026-09-22,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,15-Second Promise,,988,,,,,,,4.53,4.58502024291498,Account E
+SS0541,2026-09-22,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,1000,,,,,,,4.53,4.53,Account E
+SS0530,2026-09-23,2026-09,Bidslam,Facebook,Screen / App Demo,Bold Claim,,188,,,,,,,4.53,24.095744680851066,Account C
+SS0533,2026-09-23,2026-09,Bidslam,Facebook,Talking Head,Untagged,,694,,,,,,,4.53,6.527377521613833,Account C
+SS0531,2026-09-23,2026-09,Bidslam,Instagram,Screen / App Demo,Bold Claim,,2100,,,,,,,4.53,2.1571428571428575,Account D
+SS0534,2026-09-23,2026-09,Bidslam,Instagram,Talking Head,Untagged,,1700,,,,,,,4.53,2.6647058823529415,Account D
+SS0529,2026-09-23,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,960,,,,,,,4.53,4.71875,Account E
+SS0532,2026-09-23,2026-09,Bidslam,YouTube Shorts,Talking Head,Discovery (How Did I Not Know),,1100,,,,,,,4.53,4.118181818181818,Account E
+SS0524,2026-09-24,2026-09,Bidslam,Facebook,Screen / App Demo,Bold Claim,,269,,,,,,,4.53,16.840148698884757,Account C
+SS0527,2026-09-24,2026-09,Bidslam,Facebook,Screen / App Demo,Untagged,,142,,,,,,,4.53,31.90140845070423,Account C
+SS0525,2026-09-24,2026-09,Bidslam,Instagram,Screen / App Demo,Bold Claim,,2100,,,,,,,4.53,2.1571428571428575,Account D
+SS0528,2026-09-24,2026-09,Bidslam,Instagram,Screen / App Demo,Untagged,,1400,,,,,,,4.53,3.2357142857142858,Account D
+SS0523,2026-09-24,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,987,,,,,,,4.53,4.589665653495441,Account E
+SS0526,2026-09-24,2026-09,Bidslam,YouTube Shorts,Talking Head,Untagged,,660,,,,,,,4.53,6.863636363636364,Account E
+SS0518,2026-09-25,2026-09,Bidslam,Facebook,Screen / App Demo,Bold Claim,,233,,,,,,,4.53,19.44206008583691,Account C
+SS0521,2026-09-25,2026-09,Bidslam,Facebook,Screen / App Demo,Ranking / Debate,,177,,,,,,,4.53,25.593220338983052,Account C
+SS0519,2026-09-25,2026-09,Bidslam,Instagram,Screen / App Demo,Bold Claim,,1600,,,,,,,4.53,2.83125,Account D
+SS0522,2026-09-25,2026-09,Bidslam,Instagram,Screen / App Demo,Ranking / Debate,,278,,,,,,,4.53,16.29496402877698,Account D
+SS0517,2026-09-25,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,980,,,,,,,4.53,4.622448979591836,Account E
+SS0520,2026-09-25,2026-09,Bidslam,YouTube Shorts,Talking Head,Bold Claim,,982,,,,,,,4.53,4.6130346232179225,Account E
+SS0512,2026-09-26,2026-09,Bidslam,Facebook,Screen / App Demo,Untagged,,258,,,,,,,4.53,17.558139534883722,Account C
+SS0515,2026-09-26,2026-09,Bidslam,Facebook,Talking Head,Discovery (How Did I Not Know),,911,,,,,,,4.53,4.9725576289791436,Account C
+SS0513,2026-09-26,2026-09,Bidslam,Instagram,Screen / App Demo,Untagged,,216,,,,,,,4.53,20.97222222222222,Account D
+SS0516,2026-09-26,2026-09,Bidslam,Instagram,Talking Head,Discovery (How Did I Not Know),,2200,,,,,,,4.53,2.059090909090909,Account D
+SS0511,2026-09-26,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,1000,,,,,,,4.53,4.53,Account E
+SS0514,2026-09-26,2026-09,Bidslam,YouTube Shorts,Talking Head,Discovery (How Did I Not Know),,20,,,,,,,4.53,226.5,Account E
+SS0506,2026-09-27,2026-09,Bidslam,Facebook,Screen / App Demo,Bold Claim,,247,,,,,,,4.53,18.34008097165992,Account C
+SS0509,2026-09-27,2026-09,Bidslam,Facebook,Talking Head,Untagged,,274,,,,,,,4.53,16.532846715328468,Account C
+SS0507,2026-09-27,2026-09,Bidslam,Instagram,Screen / App Demo,Bold Claim,,1900,,,,,,,4.53,2.3842105263157896,Account D
+SS0510,2026-09-27,2026-09,Bidslam,Instagram,Talking Head,Untagged,,1200,,,,,,,4.53,3.7750000000000004,Account D
+SS0505,2026-09-27,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Story / POV,,961,,,,,,,4.53,4.713839750260146,Account E
+SS0508,2026-09-27,2026-09,Bidslam,YouTube Shorts,Talking Head,Untagged,,967,,,,,,,4.53,4.68459152016546,Account E
+SS0500,2026-09-28,2026-09,Bidslam,Facebook,Screen / App Demo,Bold Claim,,273,,,,,,,4.53,16.59340659340659,Account C
+SS0503,2026-09-28,2026-09,Bidslam,Facebook,Talking Head,Bold Claim,,227,,,,,,,4.53,19.955947136563875,Account C
+SS0501,2026-09-28,2026-09,Bidslam,Instagram,Screen / App Demo,Bold Claim,,2000,,,,,,,4.53,2.265,Account D
+SS0504,2026-09-28,2026-09,Bidslam,Instagram,Talking Head,Bold Claim,,5900,,,,,,,4.53,0.7677966101694916,Account D
+SS0499,2026-09-28,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,8,,,,,,,4.53,566.25,Account E
+SS0502,2026-09-28,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Clip Commentary,,1100,,,,,,,4.53,4.118181818181818,Account E
+SS0494,2026-09-29,2026-09,Bidslam,Facebook,Screen / App Demo,Bold Claim,,130,,,,,,,4.53,34.84615384615385,Account C
+SS0497,2026-09-29,2026-09,Bidslam,Facebook,Talking Head,Discovery (How Did I Not Know),,282,,,,,,,4.53,16.063829787234045,Account C
+SS0495,2026-09-29,2026-09,Bidslam,Instagram,Screen / App Demo,Bold Claim,,1400,,,,,,,4.53,3.2357142857142858,Account D
+SS0498,2026-09-29,2026-09,Bidslam,Instagram,Talking Head,Discovery (How Did I Not Know),,1300,,,,,,,4.53,3.4846153846153847,Account D
+SS0493,2026-09-29,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,1000,,,,,,,4.53,4.53,Account E
+SS0496,2026-09-29,2026-09,Bidslam,YouTube Shorts,Talking Head,Untagged,,1300,,,,,,,4.53,3.4846153846153847,Account E
+SS0488,2026-09-30,2026-09,Bidslam,Facebook,Screen / App Demo,Bold Claim,,330,,,,,,,4.53,13.727272727272728,Account C
+SS0491,2026-09-30,2026-09,Bidslam,Facebook,Talking Head,Discovery (How Did I Not Know),,223,,,,,,,4.53,20.31390134529148,Account C
+SS0489,2026-09-30,2026-09,Bidslam,Instagram,Screen / App Demo,Bold Claim,,2100,,,,,,,4.53,2.1571428571428575,Account D
+SS0492,2026-09-30,2026-09,Bidslam,Instagram,Talking Head,Discovery (How Did I Not Know),,745,,,,,,,4.53,6.080536912751678,Account D
+SS0487,2026-09-30,2026-09,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,1000,,,,,,,4.53,4.53,Account E
+SS0490,2026-09-30,2026-09,Bidslam,YouTube Shorts,Talking Head,Discovery (How Did I Not Know),,14,,,,,,,4.53,323.57142857142856,Account E
+SS0482,2026-10-01,2026-10,Bidslam,Facebook,Screen / App Demo,Bold Claim,,279,,,,,,,4.53,16.236559139784948,Account C
+SS0485,2026-10-01,2026-10,Bidslam,Facebook,Talking Head,Bold Claim,,418,,,,,,,4.53,10.83732057416268,Account C
+SS0483,2026-10-01,2026-10,Bidslam,Instagram,Screen / App Demo,Bold Claim,,1700,,,,,,,4.53,2.6647058823529415,Account D
+SS0486,2026-10-01,2026-10,Bidslam,Instagram,Talking Head,Bold Claim,,1300,,,,,,,4.53,3.4846153846153847,Account D
+SS0481,2026-10-01,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,948,,,,,,,4.53,4.7784810126582276,Account E
+SS0484,2026-10-01,2026-10,Bidslam,YouTube Shorts,Talking Head,Bold Claim,,1000,,,,,,,4.53,4.53,Account E
+SS0479,2026-10-02,2026-10,Bidslam,Facebook,Talking Head,Bold Claim,,574,,,,,,,4.53,7.891986062717771,Account C
+SS0480,2026-10-02,2026-10,Bidslam,Instagram,Talking Head,Bold Claim,,1400,,,,,,,4.53,3.2357142857142858,Account D
+SS0478,2026-10-02,2026-10,Bidslam,YouTube Shorts,Talking Head,Untagged,,1000,,,,,,,4.53,4.53,Account E
+SS0470,2026-10-03,2026-10,Bidslam,Facebook,Screen / App Demo,Bold Claim,,323,,,,,,,4.53,14.024767801857585,Account C
+SS0473,2026-10-03,2026-10,Bidslam,Facebook,Screen / App Demo,Discovery (How Did I Not Know),,316,,,,,,,4.53,14.335443037974684,Account C
+SS0476,2026-10-03,2026-10,Bidslam,Facebook,Screen / App Demo,Bold Claim,,251,,,,,,,4.53,18.047808764940243,Account C
+SS0471,2026-10-03,2026-10,Bidslam,Instagram,Talking Head,Untagged,,273,,,,,,,4.53,16.59340659340659,Account D
+SS0474,2026-10-03,2026-10,Bidslam,Instagram,Talking Head,Untagged,,627,,,,,,,4.53,7.22488038277512,Account D
+SS0477,2026-10-03,2026-10,Bidslam,Instagram,Talking Head,Untagged,,2000,,,,,,,4.53,2.265,Account D
+SS0469,2026-10-03,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,1100,,,,,,,4.53,4.118181818181818,Account E
+SS0472,2026-10-03,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Discovery (How Did I Not Know),,12,,,,,,,4.53,377.5,Account E
+SS0464,2026-10-04,2026-10,Bidslam,Facebook,Screen / App Demo,Untagged,,365,,,,,,,4.53,12.41095890410959,Account C
+SS0467,2026-10-04,2026-10,Bidslam,Facebook,Talking Head,Story / POV,,270,,,,,,,4.53,16.77777777777778,Account C
+SS0465,2026-10-04,2026-10,Bidslam,Instagram,Talking Head,Untagged,,1900,,,,,,,4.53,2.3842105263157896,Account D
+SS0468,2026-10-04,2026-10,Bidslam,Instagram,Talking Head,Untagged,,2300,,,,,,,4.53,1.9695652173913045,Account D
+SS0463,2026-10-04,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,1000,,,,,,,4.53,4.53,Account E
+SS0466,2026-10-04,2026-10,Bidslam,YouTube Shorts,Talking Head,Bold Claim,,1100,,,,,,,4.53,4.118181818181818,Account E
+SS0458,2026-10-05,2026-10,Bidslam,Facebook,Screen / App Demo,Bold Claim,,233,,,,,,,4.53,19.44206008583691,Account C
+SS0461,2026-10-05,2026-10,Bidslam,Facebook,Talking Head,Untagged,,50,,,,,,,4.53,90.6,Account C
+SS0459,2026-10-05,2026-10,Bidslam,Instagram,Screen / App Demo,Bold Claim,,4100,,,,,,,4.53,1.104878048780488,Account D
+SS0462,2026-10-05,2026-10,Bidslam,Instagram,Talking Head,Untagged,,279,,,,,,,4.53,16.236559139784948,Account D
+SS0457,2026-10-05,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,1200,,,,,,,4.53,3.7750000000000004,Account E
+SS0460,2026-10-05,2026-10,Bidslam,YouTube Shorts,Talking Head,Untagged,,928,,,,,,,4.53,4.88146551724138,Account E
+SS0452,2026-10-06,2026-10,Bidslam,Facebook,Screen / App Demo,Bold Claim,,235,,,,,,,4.53,19.27659574468085,Account C
+SS0455,2026-10-06,2026-10,Bidslam,Facebook,Talking Head,Untagged,,218,,,,,,,4.53,20.77981651376147,Account C
+SS0453,2026-10-06,2026-10,Bidslam,Instagram,Talking Head,Untagged,,1600,,,,,,,4.53,2.83125,Account D
+SS0456,2026-10-06,2026-10,Bidslam,Instagram,Talking Head,Untagged,,1800,,,,,,,4.53,2.5166666666666666,Account D
+SS0451,2026-10-06,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,1000,,,,,,,4.53,4.53,Account E
+SS0454,2026-10-06,2026-10,Bidslam,YouTube Shorts,Skit / Story,Story / POV,,426,,,,,,,4.53,10.633802816901408,Account E
+SS0446,2026-10-07,2026-10,Bidslam,Facebook,Screen / App Demo,Bold Claim,,296,,,,,,,4.53,15.304054054054056,Account C
+SS0449,2026-10-07,2026-10,Bidslam,Facebook,Talking Head,Story / POV,,561,,,,,,,4.53,8.074866310160429,Account C
+SS0447,2026-10-07,2026-10,Bidslam,Instagram,Screen / App Demo,Bold Claim,,120600,,,,,,,4.53,0.03756218905472637,Account D
+SS0450,2026-10-07,2026-10,Bidslam,Instagram,Talking Head,Story / POV,,1600,,,,,,,4.53,2.83125,Account D
+SS0445,2026-10-07,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,292,,,,,,,4.53,15.513698630136988,Account E
+SS0448,2026-10-07,2026-10,Bidslam,YouTube Shorts,Talking Head,Story / POV,,7,,,,,,,4.53,647.1428571428571,Account E
+SS0440,2026-10-08,2026-10,Bidslam,Facebook,Talking Head,Bold Claim,,223,,,,,,,4.53,20.31390134529148,Account C
+SS0443,2026-10-08,2026-10,Bidslam,Facebook,Skit / Story,Story / POV,,304,,,,,,,4.53,14.901315789473685,Account C
+SS0441,2026-10-08,2026-10,Bidslam,Instagram,Talking Head,Bold Claim,,2700,,,,,,,4.53,1.6777777777777778,Account D
+SS0444,2026-10-08,2026-10,Bidslam,Instagram,Skit / Story,Story / POV,,1500,,,,,,,4.53,3.02,Account D
+SS0439,2026-10-08,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,14,,,,,,,4.53,323.57142857142856,Account E
+SS0442,2026-10-08,2026-10,Bidslam,YouTube Shorts,Skit / Story,Story / POV,,478,,,,,,,4.53,9.476987447698745,Account E
+SS0434,2026-10-09,2026-10,Bidslam,Facebook,Screen / App Demo,Bold Claim,,230,,,,,,,4.53,19.695652173913043,Account C
+SS0437,2026-10-09,2026-10,Bidslam,Facebook,Skit / Story,Story / POV,,238,,,,,,,4.53,19.03361344537815,Account C
+SS0435,2026-10-09,2026-10,Bidslam,Instagram,Screen / App Demo,Bold Claim,,81500,,,,,,,4.53,0.05558282208588958,Account D
+SS0438,2026-10-09,2026-10,Bidslam,Instagram,Skit / Story,Story / POV,,1500,,,,,,,4.53,3.02,Account D
+SS0433,2026-10-09,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,14,,,,,,,4.53,323.57142857142856,Account E
+SS0436,2026-10-09,2026-10,Bidslam,YouTube Shorts,Skit / Story,Story / POV,,94,,,,,,,4.53,48.19148936170213,Account E
+SS0428,2026-10-10,2026-10,Bidslam,Facebook,Screen / App Demo,Bold Claim,,309,,,,,,,4.53,14.660194174757283,Account C
+SS0431,2026-10-10,2026-10,Bidslam,Facebook,Talking Head,Question / Relatable,,223,,,,,,,4.53,20.31390134529148,Account C
+SS0429,2026-10-10,2026-10,Bidslam,Instagram,Screen / App Demo,Bold Claim,,2800,,,,,,,4.53,1.6178571428571429,Account D
+SS0432,2026-10-10,2026-10,Bidslam,Instagram,Talking Head,Question / Relatable,,1200,,,,,,,4.53,3.7750000000000004,Account D
+SS0427,2026-10-10,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,6,,,,,,,4.53,755.0,Account E
+SS0430,2026-10-10,2026-10,Bidslam,YouTube Shorts,Talking Head,Question / Relatable,,1000,,,,,,,4.53,4.53,Account E
+SS0422,2026-10-11,2026-10,Bidslam,Facebook,Screen / App Demo,Bold Claim,,119,,,,,,,4.53,38.0672268907563,Account C
+SS0426,2026-10-11,2026-10,Bidslam,Facebook,Talking Head,Story / POV,,239,,,,,,,4.53,18.95397489539749,Account C
+SS0423,2026-10-11,2026-10,Bidslam,Instagram,Screen / App Demo,Bold Claim,,3000,,,,,,,4.53,1.51,Account D
+SS0425,2026-10-11,2026-10,Bidslam,Instagram,Talking Head,Story / POV,,1400,,,,,,,4.53,3.2357142857142858,Account D
+SS0421,2026-10-11,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,211,,,,,,,4.53,21.46919431279621,Account E
+SS0424,2026-10-11,2026-10,Bidslam,YouTube Shorts,Talking Head,Story / POV,,9,,,,,,,4.53,503.3333333333334,Account E
+SS0416,2026-10-12,2026-10,Bidslam,Facebook,Screen / App Demo,Bold Claim,,211,,,,,,,4.53,21.46919431279621,Account C
+SS0419,2026-10-12,2026-10,Bidslam,Facebook,Talking Head,Discovery (How Did I Not Know),,205,,,,,,,4.53,22.09756097560976,Account C
+SS0417,2026-10-12,2026-10,Bidslam,Instagram,Screen / App Demo,Bold Claim,,1600,,,,,,,4.53,2.83125,Account D
+SS0420,2026-10-12,2026-10,Bidslam,Instagram,Talking Head,Discovery (How Did I Not Know),,1300,,,,,,,4.53,3.4846153846153847,Account D
+SS0415,2026-10-12,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,211,,,,,,,4.53,21.46919431279621,Account E
+SS0418,2026-10-12,2026-10,Bidslam,YouTube Shorts,Talking Head,Discovery (How Did I Not Know),,189,,,,,,,4.53,23.96825396825397,Account E
+SS0410,2026-10-13,2026-10,Bidslam,Facebook,Screen / App Demo,Bold Claim,,266,,,,,,,4.53,17.030075187969928,Account C
+SS0413,2026-10-13,2026-10,Bidslam,Facebook,Talking Head,Story / POV,,300,,,,,,,4.53,15.100000000000001,Account C
+SS0411,2026-10-13,2026-10,Bidslam,Instagram,Screen / App Demo,Bold Claim,,2800,,,,,,,4.53,1.6178571428571429,Account D
+SS0414,2026-10-13,2026-10,Bidslam,Instagram,Talking Head,Story / POV,,1400,,,,,,,4.53,3.2357142857142858,Account D
+SS0409,2026-10-13,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,139,,,,,,,4.53,32.58992805755396,Account E
+SS0412,2026-10-13,2026-10,Bidslam,YouTube Shorts,Talking Head,Story / POV,,4,,,,,,,4.53,1132.5,Account E
+SS0404,2026-10-14,2026-10,Bidslam,Facebook,Screen / App Demo,Bold Claim,,295,,,,,,,4.53,15.355932203389832,Account C
+SS0407,2026-10-14,2026-10,Bidslam,Facebook,Talking Head,Discovery (How Did I Not Know),,260,,,,,,,4.53,17.423076923076923,Account C
+IG0104,2026-10-14,2026-10,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,1200,53,0,16,0,69.0,0.0575,,,Account F; caption: This be the funniest thing
+SS0405,2026-10-14,2026-10,Bidslam,Instagram,Screen / App Demo,Bold Claim,,1300,,,,,,,4.53,3.4846153846153847,Account D
+SS0408,2026-10-14,2026-10,Bidslam,Instagram,Talking Head,Discovery (How Did I Not Know),,1400,,,,,,,4.53,3.2357142857142858,Account D
+SS0403,2026-10-14,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,380,,,,,,,4.53,11.921052631578949,Account E
+SS0406,2026-10-14,2026-10,Bidslam,YouTube Shorts,Talking Head,Bold Claim,,5,,,,,,,4.53,906.0,Account E
+SS0398,2026-10-15,2026-10,Bidslam,Facebook,Screen / App Demo,Bold Claim,,253,,,,,,,4.53,17.90513833992095,Account C
+SS0401,2026-10-15,2026-10,Bidslam,Facebook,Talking Head,Bold Claim,,378,,,,,,,4.53,11.984126984126984,Account C
+IG0103,2026-10-15,2026-10,CutAI,Instagram,Screen / App Demo,Myth-Bust (It's Easy),,909,8,0,11,0,19.0,0.020902090209020903,,,Account F; caption: Why even edit videos manually
+SS0399,2026-10-15,2026-10,Bidslam,Instagram,Screen / App Demo,Bold Claim,,1800,,,,,,,4.53,2.5166666666666666,Account D
+SS0402,2026-10-15,2026-10,Bidslam,Instagram,Talking Head,Bold Claim,,1200,,,,,,,4.53,3.7750000000000004,Account D
+SS0397,2026-10-15,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,925,,,,,,,4.53,4.897297297297298,Account E
+SS0400,2026-10-15,2026-10,Bidslam,YouTube Shorts,Talking Head,Bold Claim,,301,,,,,,,4.53,15.04983388704319,Account E
+SS0392,2026-10-16,2026-10,Bidslam,Facebook,Talking Head,Question / Relatable,,275,,,,,,,4.53,16.472727272727273,Account C
+SS0395,2026-10-16,2026-10,Bidslam,Facebook,Talking Head,Discovery (How Did I Not Know),,241,,,,,,,4.53,18.796680497925312,Account C
+IG0102,2026-10-16,2026-10,CutAI,Instagram,Screen / App Demo,Myth-Bust (It's Easy),,638,4,0,1,0,5.0,0.007836990595611285,,,Account F; caption: Stop wasting time on editing yourself
+SS0393,2026-10-16,2026-10,Bidslam,Instagram,Talking Head,Question / Relatable,,485,,,,,,,4.53,9.34020618556701,Account D
+SS0396,2026-10-16,2026-10,Bidslam,Instagram,Talking Head,Discovery (How Did I Not Know),,314,,,,,,,4.53,14.42675159235669,Account D
+SS0391,2026-10-16,2026-10,Bidslam,YouTube Shorts,Talking Head,Question / Relatable,,95,,,,,,,4.53,47.684210526315795,Account E
+SS0394,2026-10-16,2026-10,Bidslam,YouTube Shorts,Talking Head,Discovery (How Did I Not Know),,29,,,,,,,4.53,156.20689655172416,Account E
+SS0386,2026-10-17,2026-10,Bidslam,Facebook,Screen / App Demo,Bold Claim,,261,,,,,,,4.53,17.35632183908046,Account C
+SS0389,2026-10-17,2026-10,Bidslam,Facebook,Talking Head,Question / Relatable,,226,,,,,,,4.53,20.04424778761062,Account C
+IG0101,2026-10-17,2026-10,CutAI,Instagram,Screen / App Demo,Bold Claim,,409,2,0,0,0,2.0,0.004889975550122249,,,Account F; caption: This is a crazy productivity hack
+SS0387,2026-10-17,2026-10,Bidslam,Instagram,Screen / App Demo,Bold Claim,,1800,,,,,,,4.53,2.5166666666666666,Account D
+SS0390,2026-10-17,2026-10,Bidslam,Instagram,Talking Head,Question / Relatable,,1400,,,,,,,4.53,3.2357142857142858,Account D
+SS0385,2026-10-17,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,96,,,,,,,4.53,47.1875,Account E
+SS0388,2026-10-17,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Story / POV,,7,,,,,,,4.53,647.1428571428571,Account E
+SS0380,2026-10-18,2026-10,Bidslam,Facebook,Screen / App Demo,Bold Claim,,183,,,,,,,4.53,24.75409836065574,Account C
+SS0383,2026-10-18,2026-10,Bidslam,Facebook,Talking Head,Discovery (How Did I Not Know),,213,,,,,,,4.53,21.267605633802816,Account C
+IG0100,2026-10-18,2026-10,CutAI,Instagram,Screen / App Demo,Discovery (How Did I Not Know),,710,1,0,0,0,1.0,0.0014084507042253522,,,Account F; caption: I did not know Ai could edit videos
+SS0381,2026-10-18,2026-10,Bidslam,Instagram,Screen / App Demo,Bold Claim,,26500,,,,,,,4.53,0.1709433962264151,Account D
+SS0384,2026-10-18,2026-10,Bidslam,Instagram,Talking Head,Discovery (How Did I Not Know),,1400,,,,,,,4.53,3.2357142857142858,Account D
+SS0379,2026-10-18,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,2,,,,,,,4.53,2265.0,Account E
+SS0382,2026-10-18,2026-10,Bidslam,YouTube Shorts,Talking Head,Discovery (How Did I Not Know),,85,,,,,,,4.53,53.294117647058826,Account E
+SS0374,2026-10-19,2026-10,Bidslam,Facebook,Screen / App Demo,Bold Claim,,211,,,,,,,4.53,21.46919431279621,Account C
+SS0377,2026-10-19,2026-10,Bidslam,Facebook,Talking Head,Discovery (How Did I Not Know),,275,,,,,,,4.53,16.472727272727273,Account C
+IG0099,2026-10-19,2026-10,CutAI,Instagram,Screen / App Demo,Bold Claim,,381,1,0,0,0,1.0,0.0026246719160104987,,,Account F; caption: Ai is actually insane nowadays
+SS0375,2026-10-19,2026-10,Bidslam,Instagram,Screen / App Demo,Bold Claim,,1500,,,,,,,4.53,3.02,Account D
+SS0373,2026-10-19,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,223,,,,,,,4.53,20.31390134529148,Account E
+SS0376,2026-10-19,2026-10,Bidslam,YouTube Shorts,Talking Head,Untagged,,22,,,,,,,4.53,205.90909090909093,Account E
+SS0368,2026-10-20,2026-10,Bidslam,Facebook,Screen / App Demo,Bold Claim,,101,,,,,,,4.53,44.851485148514854,Account C
+SS0371,2026-10-20,2026-10,Bidslam,Facebook,Talking Head,Discovery (How Did I Not Know),,131,,,,,,,4.53,34.580152671755734,Account C
+IG0098,2026-10-20,2026-10,CutAI,Instagram,Talking Head,Ranking / Debate,,518,3,0,0,0,3.0,0.005791505791505791,,,Account F; caption: The difference between these
+SS0369,2026-10-20,2026-10,Bidslam,Instagram,Talking Head,Untagged,,2000,,,,,,,4.53,2.265,Account D
+SS0372,2026-10-20,2026-10,Bidslam,Instagram,Talking Head,Untagged,,1100,,,,,,,4.53,4.118181818181818,Account D
+SS0367,2026-10-20,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,521,,,,,,,4.53,8.69481765834933,Account E
+SS0370,2026-10-20,2026-10,Bidslam,YouTube Shorts,Talking Head,Bold Claim,,262,,,,,,,4.53,17.290076335877867,Account E
+SS0362,2026-10-21,2026-10,Bidslam,Facebook,Screen / App Demo,Bold Claim,,359,,,,,,,4.53,12.618384401114207,Account C
+SS0365,2026-10-21,2026-10,Bidslam,Facebook,Talking Head,Discovery (How Did I Not Know),,316,,,,,,,4.53,14.335443037974684,Account C
+IG0097,2026-10-21,2026-10,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,459,4,0,0,0,4.0,0.008714596949891068,,,Account F; caption: Having a mysterious instagram
+SS0363,2026-10-21,2026-10,Bidslam,Instagram,Talking Head,Untagged,,31000,,,,,,,4.53,0.1461290322580645,Account D
+SS0366,2026-10-21,2026-10,Bidslam,Instagram,Talking Head,Untagged,,1600,,,,,,,4.53,2.83125,Account D
+SS0361,2026-10-21,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,405,,,,,,,4.53,11.185185185185185,Account E
+SS0364,2026-10-21,2026-10,Bidslam,YouTube Shorts,Talking Head,Discovery (How Did I Not Know),,8,,,,,,,4.53,566.25,Account E
+SS0356,2026-10-22,2026-10,Bidslam,Facebook,Screen / App Demo,Bold Claim,,268,,,,,,,4.53,16.902985074626866,Account C
+SS0359,2026-10-22,2026-10,Bidslam,Facebook,Talking Head,Discovery (How Did I Not Know),,206,,,,,,,4.53,21.990291262135923,Account C
+IG0096,2026-10-22,2026-10,CutAI,Instagram,Green Screen / Photo Background,Myth-Bust (It's Easy),,1900,15,0,6,0,21.0,0.011052631578947368,,,"Account F; caption: It's a delicate art, but pretty easy"
+SS0357,2026-10-22,2026-10,Bidslam,Instagram,Talking Head,Untagged,,1900,,,,,,,4.53,2.3842105263157896,Account D
+SS0360,2026-10-22,2026-10,Bidslam,Instagram,Talking Head,Untagged,,1600,,,,,,,4.53,2.83125,Account D
+SS0355,2026-10-22,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,16,,,,,,,4.53,283.125,Account E
+SS0358,2026-10-22,2026-10,Bidslam,YouTube Shorts,Talking Head,Discovery (How Did I Not Know),,1,,,,,,,4.53,4530.0,Account E
+SS0350,2026-10-23,2026-10,Bidslam,Facebook,Talking Head,Question / Relatable,,308,,,,,,,4.53,14.707792207792208,Account C
+SS0353,2026-10-23,2026-10,Bidslam,Facebook,Talking Head,Discovery (How Did I Not Know),,204,,,,,,,4.53,22.205882352941178,Account C
+IG0095,2026-10-23,2026-10,CutAI,Instagram,Green Screen / Photo Background,Myth-Bust (It's Easy),,431,2,0,0,0,2.0,0.004640371229698376,,,Account F; caption: Time is shorter than you think
+SS0351,2026-10-23,2026-10,Bidslam,Instagram,Talking Head,Question / Relatable,,339,,,,,,,4.53,13.36283185840708,Account D
+SS0354,2026-10-23,2026-10,Bidslam,Instagram,Talking Head,Untagged,,252,,,,,,,4.53,17.976190476190474,Account D
+SS0349,2026-10-23,2026-10,Bidslam,YouTube Shorts,Talking Head,Question / Relatable,,908,,,,,,,4.53,4.988986784140969,Account E
+SS0352,2026-10-23,2026-10,Bidslam,YouTube Shorts,Talking Head,Discovery (How Did I Not Know),,32,,,,,,,4.53,141.5625,Account E
+SS0345,2026-10-24,2026-10,Bidslam,Facebook,Screen / App Demo,Bold Claim,,475,,,,,,,4.53,9.536842105263158,Account C
+SS0347,2026-10-24,2026-10,Bidslam,Facebook,Talking Head,Untagged,,300,,,,,,,4.53,15.100000000000001,Account C
+IG0094,2026-10-24,2026-10,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,1000,14,0,0,0,14.0,0.014,,,Account F; caption: This art must be perfectly crafted
+SS0344,2026-10-24,2026-10,Bidslam,Instagram,Screen / App Demo,Bold Claim,,3000,,,,,,,4.53,1.51,Account D
+SS0348,2026-10-24,2026-10,Bidslam,Instagram,Talking Head,Untagged,,1200,,,,,,,4.53,3.7750000000000004,Account D
+SS0343,2026-10-24,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,1200,,,,,,,4.53,3.7750000000000004,Account E
+SS0346,2026-10-24,2026-10,Bidslam,YouTube Shorts,Talking Head,Bold Claim,,204,,,,,,,4.53,22.205882352941178,Account E
+SS0338,2026-10-25,2026-10,Bidslam,Facebook,Screen / App Demo,Bold Claim,,267,,,,,,,4.53,16.966292134831463,Account C
+SS0341,2026-10-25,2026-10,Bidslam,Facebook,Talking Head,Untagged,,317,,,,,,,4.53,14.290220820189274,Account C
+IG0093,2026-10-25,2026-10,CutAI,Instagram,Green Screen / Photo Background,Tips / Value,,783,7,0,1,0,8.0,0.010217113665389528,,,Account F; caption: This is how to stay mysterious
+SS0204,2026-10-25,2026-10,Vertus,Instagram,Talking Head,Untagged,,113,,,,,,,16.11,142.56637168141592,Account G
+SS0339,2026-10-25,2026-10,Bidslam,Instagram,Screen / App Demo,Bold Claim,,5800,,,,,,,4.53,0.7810344827586208,Account D
+SS0342,2026-10-25,2026-10,Bidslam,Instagram,Talking Head,Untagged,,1300,,,,,,,4.53,3.4846153846153847,Account D
+SS0340,2026-10-25,2026-10,Bidslam,YouTube Shorts,Talking Head,Untagged,,221,,,,,,,4.53,20.497737556561088,Account E
+SS0332,2026-10-26,2026-10,Bidslam,Facebook,Screen / App Demo,Bold Claim,,217,,,,,,,4.53,20.87557603686636,Account C
+SS0335,2026-10-26,2026-10,Bidslam,Facebook,Talking Head,Discovery (How Did I Not Know),,212,,,,,,,4.53,21.367924528301888,Account C
+IG0092,2026-10-26,2026-10,CutAI,Instagram,Green Screen / Photo Background,Tips / Value,,7600,236,2,355,0,593.0,0.07802631578947368,,,Account F; caption: How to have a mysterious persona
+SS0202,2026-10-26,2026-10,Vertus,Instagram,Talking Head,Untagged,,128,,,,,,,16.11,125.859375,Account G
+SS0333,2026-10-26,2026-10,Bidslam,Instagram,Screen / App Demo,Bold Claim,,3800,,,,,,,4.53,1.1921052631578948,Account D
+SS0336,2026-10-26,2026-10,Bidslam,Instagram,Talking Head,Discovery (How Did I Not Know),,1600,,,,,,,4.53,2.83125,Account D
+SS0201,2026-10-26,2026-10,Vertus,YouTube Shorts,Talking Head,Untagged,,1400,,,,,,,16.11,11.507142857142856,Account G
+SS0203,2026-10-26,2026-10,Vertus,YouTube Shorts,Talking Head,Bold Claim,,1200,,,,,,,16.11,13.424999999999999,Account G
+SS0331,2026-10-26,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,1,,,,,,,4.53,4530.0,Account E
+SS0334,2026-10-26,2026-10,Bidslam,YouTube Shorts,Talking Head,Discovery (How Did I Not Know),,85,,,,,,,4.53,53.294117647058826,Account E
+SS0326,2026-10-27,2026-10,Bidslam,Facebook,Screen / App Demo,Bold Claim,,208,,,,,,,4.53,21.778846153846157,Account C
+SS0329,2026-10-27,2026-10,Bidslam,Facebook,Talking Head,Discovery (How Did I Not Know),,205,,,,,,,4.53,22.09756097560976,Account C
+IG0091,2026-10-27,2026-10,CutAI,Instagram,Green Screen / Photo Background,Tips / Value,,2400,24,0,12,0,36.0,0.015,,,Account F; caption: How to have aura on instagram
+SS0199,2026-10-27,2026-10,Vertus,Instagram,Talking Head,Untagged,,113,,,,,,,16.11,142.56637168141592,Account G
+SS0200,2026-10-27,2026-10,Vertus,Instagram,Talking Head,Untagged,,125,,,,,,,16.11,128.88,Account G
+SS0327,2026-10-27,2026-10,Bidslam,Instagram,Screen / App Demo,Bold Claim,,1800,,,,,,,4.53,2.5166666666666666,Account D
+SS0330,2026-10-27,2026-10,Bidslam,Instagram,Talking Head,Discovery (How Did I Not Know),,216,,,,,,,4.53,20.97222222222222,Account D
+SS0197,2026-10-27,2026-10,Vertus,YouTube Shorts,Talking Head,Clip Commentary,,1200,,,,,,,16.11,13.424999999999999,Account G
+SS0198,2026-10-27,2026-10,Vertus,YouTube Shorts,Screen / App Demo,Bold Claim,,1600,,,,,,,16.11,10.06875,Account G
+SS0325,2026-10-27,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,1100,,,,,,,4.53,4.118181818181818,Account E
+SS0319,2026-10-28,2026-10,Bidslam,Facebook,Screen / App Demo,Bold Claim,,276,,,,,,,4.53,16.41304347826087,Account C
+SS0322,2026-10-28,2026-10,Bidslam,Facebook,Screen / App Demo,Discovery (How Did I Not Know),,245,,,,,,,4.53,18.489795918367346,Account C
+SS0324,2026-10-28,2026-10,Bidslam,Facebook,Screen / App Demo,Discovery (How Did I Not Know),,212,,,,,,,4.53,21.367924528301888,Account C
+IG0090,2026-10-28,2026-10,CutAI,Instagram,Green Screen / Photo Background,Tips / Value,,2300,48,0,6,0,54.0,0.023478260869565216,,,Account F; caption: To have a mysterious persona
+SS0194,2026-10-28,2026-10,Vertus,Instagram,Talking Head,Tips / Value,,115,,,,,,,16.11,140.08695652173913,Account G
+SS0196,2026-10-28,2026-10,Vertus,Instagram,Talking Head,Untagged,,126,,,,,,,16.11,127.85714285714286,Account G
+SS0320,2026-10-28,2026-10,Bidslam,Instagram,Screen / App Demo,Bold Claim,,1800,,,,,,,4.53,2.5166666666666666,Account D
+SS0323,2026-10-28,2026-10,Bidslam,Instagram,Screen / App Demo,Discovery (How Did I Not Know),,1600,,,,,,,4.53,2.83125,Account D
+SS0193,2026-10-28,2026-10,Vertus,YouTube Shorts,Talking Head,Tips / Value,,1300,,,,,,,16.11,12.392307692307693,Account G
+SS0195,2026-10-28,2026-10,Vertus,YouTube Shorts,Screen / App Demo,Tips / Value,,1400,,,,,,,16.11,11.507142857142856,Account G
+SS0318,2026-10-28,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,1000,,,,,,,4.53,4.53,Account E
+SS0321,2026-10-28,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Discovery (How Did I Not Know),,1200,,,,,,,4.53,3.7750000000000004,Account E
+SS0313,2026-10-29,2026-10,Bidslam,Facebook,Screen / App Demo,Bold Claim,,233,,,,,,,4.53,19.44206008583691,Account C
+SS0316,2026-10-29,2026-10,Bidslam,Facebook,Talking Head,Discovery (How Did I Not Know),,246,,,,,,,4.53,18.414634146341466,Account C
+SS0190,2026-10-29,2026-10,Vertus,Instagram,Talking Head,Bold Claim,,221,,,,,,,16.11,72.89592760180994,Account G
+SS0192,2026-10-29,2026-10,Vertus,Instagram,Talking Head,Untagged,,121,,,,,,,16.11,133.14049586776858,Account G
+SS0314,2026-10-29,2026-10,Bidslam,Instagram,Screen / App Demo,Bold Claim,,1800,,,,,,,4.53,2.5166666666666666,Account D
+SS0317,2026-10-29,2026-10,Bidslam,Instagram,Talking Head,Discovery (How Did I Not Know),,1300,,,,,,,4.53,3.4846153846153847,Account D
+SS0189,2026-10-29,2026-10,Vertus,YouTube Shorts,Talking Head,Bold Claim,,1200,,,,,,,16.11,13.424999999999999,Account G
+SS0191,2026-10-29,2026-10,Vertus,YouTube Shorts,Screen / App Demo,Tips / Value,,1400,,,,,,,16.11,11.507142857142856,Account G
+SS0312,2026-10-29,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,4,,,,,,,4.53,1132.5,Account E
+SS0315,2026-10-29,2026-10,Bidslam,YouTube Shorts,Talking Head,Discovery (How Did I Not Know),,3,,,,,,,4.53,1510.0,Account E
+SS0307,2026-10-30,2026-10,Bidslam,Facebook,Screen / App Demo,Bold Claim,,269,,,,,,,4.53,16.840148698884757,Account C
+SS0310,2026-10-30,2026-10,Bidslam,Facebook,Talking Head,Discovery (How Did I Not Know),,229,,,,,,,4.53,19.78165938864629,Account C
+IG0089,2026-10-30,2026-10,CutAI,Instagram,Green Screen / Photo Background,Tips / Value,,3000,55,0,13,0,68.0,0.02266666666666667,,,Account F; caption: To have a good personality online
+SS0186,2026-10-30,2026-10,Vertus,Instagram,Screen / App Demo,Untagged,,167,,,,,,,16.11,96.46706586826346,Account G
+SS0188,2026-10-30,2026-10,Vertus,Instagram,Screen / App Demo,Tips / Value,,136,,,,,,,16.11,118.45588235294117,Account G
+SS0308,2026-10-30,2026-10,Bidslam,Instagram,Screen / App Demo,Bold Claim,,2500,,,,,,,4.53,1.812,Account D
+SS0311,2026-10-30,2026-10,Bidslam,Instagram,Talking Head,Discovery (How Did I Not Know),,1300,,,,,,,4.53,3.4846153846153847,Account D
+SS0185,2026-10-30,2026-10,Vertus,YouTube Shorts,Screen / App Demo,Untagged,,1100,,,,,,,16.11,14.645454545454545,Account G
+SS0187,2026-10-30,2026-10,Vertus,YouTube Shorts,Talking Head,Tips / Value,,1600,,,,,,,16.11,10.06875,Account G
+SS0306,2026-10-30,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,4,,,,,,,4.53,1132.5,Account E
+SS0309,2026-10-30,2026-10,Bidslam,YouTube Shorts,Talking Head,Discovery (How Did I Not Know),,2,,,,,,,4.53,2265.0,Account E
+SS0301,2026-10-31,2026-10,Bidslam,Facebook,Screen / App Demo,Bold Claim,,134,,,,,,,4.53,33.80597014925373,Account C
+SS0304,2026-10-31,2026-10,Bidslam,Facebook,Talking Head,Discovery (How Did I Not Know),,227,,,,,,,4.53,19.955947136563875,Account C
+IG0088,2026-10-31,2026-10,CutAI,Instagram,Green Screen / Photo Background,Tips / Value,,3100,46,2,33,0,81.0,0.026129032258064518,,,Account F; caption: If you want aura online you need
+SS0182,2026-10-31,2026-10,Vertus,Instagram,Screen / App Demo,Tips / Value,,195,,,,,,,16.11,82.61538461538461,Account G
+SS0184,2026-10-31,2026-10,Vertus,Instagram,Screen / App Demo,Tips / Value,,220,,,,,,,16.11,73.22727272727272,Account G
+SS0302,2026-10-31,2026-10,Bidslam,Instagram,Screen / App Demo,Bold Claim,,1600,,,,,,,4.53,2.83125,Account D
+SS0181,2026-10-31,2026-10,Vertus,YouTube Shorts,Screen / App Demo,Tips / Value,,2900,,,,,,,16.11,5.555172413793104,Account G
+SS0183,2026-10-31,2026-10,Vertus,YouTube Shorts,Screen / App Demo,Tips / Value,,1000,,,,,,,16.11,16.11,Account G
+SS0300,2026-10-31,2026-10,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,1000,,,,,,,4.53,4.53,Account E
+SS0295,2026-11-01,2026-11,Bidslam,Facebook,Screen / App Demo,Bold Claim,,228,,,,,,,4.53,19.86842105263158,Account C
+SS0298,2026-11-01,2026-11,Bidslam,Facebook,Talking Head,Discovery (How Did I Not Know),,431,,,,,,,4.53,10.510440835266822,Account C
+IG0087,2026-11-01,2026-11,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,3800,132,0,112,0,244.0,0.06421052631578947,,,Account F; caption: Having a recognizable personality (2)
+SS0178,2026-11-01,2026-11,Vertus,Instagram,Screen / App Demo,Untagged,,240,,,,,,,16.11,67.125,Account G
+SS0180,2026-11-01,2026-11,Vertus,Instagram,Screen / App Demo,Tips / Value,,238,,,,,,,16.11,67.6890756302521,Account G
+SS0296,2026-11-01,2026-11,Bidslam,Instagram,Screen / App Demo,Bold Claim,,1600,,,,,,,4.53,2.83125,Account D
+SS0299,2026-11-01,2026-11,Bidslam,Instagram,Talking Head,Discovery (How Did I Not Know),,1300,,,,,,,4.53,3.4846153846153847,Account D
+SS0177,2026-11-01,2026-11,Vertus,YouTube Shorts,Talking Head,Bold Claim,,944,,,,,,,16.11,17.065677966101692,Account G
+SS0179,2026-11-01,2026-11,Vertus,YouTube Shorts,Screen / App Demo,Tips / Value,,1100,,,,,,,16.11,14.645454545454545,Account G
+SS0297,2026-11-01,2026-11,Bidslam,YouTube Shorts,Talking Head,Discovery (How Did I Not Know),,1,,,,,,,4.53,4530.0,Account E
+SS0290,2026-11-02,2026-11,Bidslam,Facebook,Screen / App Demo,Bold Claim,,132,,,,,,,4.53,34.31818181818182,Account C
+SS0293,2026-11-02,2026-11,Bidslam,Facebook,Talking Head,Bold Claim,,250,,,,,,,4.53,18.12,Account C
+IG0086,2026-11-02,2026-11,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,2700,73,0,43,0,116.0,0.04296296296296296,,,Account F; caption: Having aura online is something
+SS0174,2026-11-02,2026-11,Vertus,Instagram,Talking Head,Untagged,,201,,,,,,,16.11,80.14925373134328,Account G
+SS0176,2026-11-02,2026-11,Vertus,Instagram,Screen / App Demo,Tips / Value,,171,,,,,,,16.11,94.21052631578947,Account G
+SS0291,2026-11-02,2026-11,Bidslam,Instagram,Screen / App Demo,Bold Claim,,2200,,,,,,,4.53,2.059090909090909,Account D
+SS0294,2026-11-02,2026-11,Bidslam,Instagram,Talking Head,Bold Claim,,546,,,,,,,4.53,8.296703296703296,Account D
+SS0173,2026-11-02,2026-11,Vertus,YouTube Shorts,Screen / App Demo,Tips / Value,,1100,,,,,,,16.11,14.645454545454545,Account G
+SS0175,2026-11-02,2026-11,Vertus,YouTube Shorts,Talking Head,Tips / Value,,1400,,,,,,,16.11,11.507142857142856,Account G
+SS0289,2026-11-02,2026-11,Bidslam,YouTube Shorts,Screen / App Demo,Untagged,,1200,,,,,,,4.53,3.7750000000000004,Account E
+SS0284,2026-11-03,2026-11,Bidslam,Facebook,Screen / App Demo,Bold Claim,,124,,,,,,,4.53,36.532258064516135,Account C
+SS0287,2026-11-03,2026-11,Bidslam,Facebook,Talking Head,Discovery (How Did I Not Know),,264,,,,,,,4.53,17.15909090909091,Account C
+IG0085,2026-11-03,2026-11,CutAI,Instagram,Green Screen / Photo Background,Tips / Value,,2700,52,0,76,0,128.0,0.047407407407407405,,,Account F; caption: The best way to have a mysterious
+SS0170,2026-11-03,2026-11,Vertus,Instagram,Screen / App Demo,Untagged,,199,,,,,,,16.11,80.95477386934672,Account G
+SS0172,2026-11-03,2026-11,Vertus,Instagram,Screen / App Demo,Tips / Value,,157,,,,,,,16.11,102.61146496815286,Account G
+SS0285,2026-11-03,2026-11,Bidslam,Instagram,Screen / App Demo,Bold Claim,,1900,,,,,,,4.53,2.3842105263157896,Account D
+SS0288,2026-11-03,2026-11,Bidslam,Instagram,Talking Head,Discovery (How Did I Not Know),,1200,,,,,,,4.53,3.7750000000000004,Account D
+SS0169,2026-11-03,2026-11,Vertus,YouTube Shorts,Screen / App Demo,Bold Claim,,1000,,,,,,,16.11,16.11,Account G
+SS0171,2026-11-03,2026-11,Vertus,YouTube Shorts,Screen / App Demo,Tips / Value,,1400,,,,,,,16.11,11.507142857142856,Account G
+SS0283,2026-11-03,2026-11,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,1100,,,,,,,4.53,4.118181818181818,Account E
+SS0286,2026-11-03,2026-11,Bidslam,YouTube Shorts,Talking Head,Discovery (How Did I Not Know),,1000,,,,,,,4.53,4.53,Account E
+SS0278,2026-11-04,2026-11,Bidslam,Facebook,Screen / App Demo,Bold Claim,,259,,,,,,,4.53,17.490347490347492,Account C
+SS0281,2026-11-04,2026-11,Bidslam,Facebook,Screen / App Demo,Discovery (How Did I Not Know),,286,,,,,,,4.53,15.83916083916084,Account C
+IG0084,2026-11-04,2026-11,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,3900,92,0,78,0,170.0,0.04358974358974359,,,Account F; caption: Having mysterious aura is a nuance
+SS0166,2026-11-04,2026-11,Vertus,Instagram,Screen / App Demo,Tips / Value,,199,,,,,,,16.11,80.95477386934672,Account G
+SS0168,2026-11-04,2026-11,Vertus,Instagram,Clip Reaction,Clip Commentary,,1600,,,,,,,16.11,10.06875,Account G
+SS0279,2026-11-04,2026-11,Bidslam,Instagram,Screen / App Demo,Bold Claim,,1300,,,,,,,4.53,3.4846153846153847,Account D
+SS0282,2026-11-04,2026-11,Bidslam,Instagram,Screen / App Demo,Discovery (How Did I Not Know),,221,,,,,,,4.53,20.497737556561088,Account D
+SS0165,2026-11-04,2026-11,Vertus,YouTube Shorts,Screen / App Demo,Tips / Value,,1000,,,,,,,16.11,16.11,Account G
+SS0167,2026-11-04,2026-11,Vertus,YouTube Shorts,Clip Reaction,Clip Commentary,,3300,,,,,,,16.11,4.881818181818182,Account G
+SS0277,2026-11-04,2026-11,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,1200,,,,,,,4.53,3.7750000000000004,Account E
+SS0280,2026-11-04,2026-11,Bidslam,YouTube Shorts,Screen / App Demo,Discovery (How Did I Not Know),,1,,,,,,,4.53,4530.0,Account E
+SS0272,2026-11-05,2026-11,Bidslam,Facebook,Screen / App Demo,Bold Claim,,296,,,,,,,4.53,15.304054054054056,Account C
+SS0275,2026-11-05,2026-11,Bidslam,Facebook,Talking Head,Discovery (How Did I Not Know),,212,,,,,,,4.53,21.367924528301888,Account C
+IG0083,2026-11-05,2026-11,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,15200,711,2,411,0,1124.0,0.07394736842105264,,,Account F; caption: Having aura online is a delicate
+SS0162,2026-11-05,2026-11,Vertus,Instagram,Screen / App Demo,Tips / Value,,191,,,,,,,16.11,84.34554973821989,Account G
+SS0164,2026-11-05,2026-11,Vertus,Instagram,Clip Reaction,Clip Commentary,,847,,,,,,,16.11,19.020070838252654,Account G
+SS0273,2026-11-05,2026-11,Bidslam,Instagram,Talking Head,Untagged,,1500,,,,,,,4.53,3.02,Account D
+SS0276,2026-11-05,2026-11,Bidslam,Instagram,Talking Head,Untagged,,527,,,,,,,4.53,8.595825426944971,Account D
+SS0161,2026-11-05,2026-11,Vertus,YouTube Shorts,Screen / App Demo,Tips / Value,,1400,,,,,,,16.11,11.507142857142856,Account G
+SS0163,2026-11-05,2026-11,Vertus,YouTube Shorts,Clip Reaction,Clip Commentary,,1600,,,,,,,16.11,10.06875,Account G
+SS0271,2026-11-05,2026-11,Bidslam,YouTube Shorts,Screen / App Demo,Bold Claim,,1000,,,,,,,4.53,4.53,Account E
+SS0274,2026-11-05,2026-11,Bidslam,YouTube Shorts,Talking Head,Discovery (How Did I Not Know),,935,,,,,,,4.53,4.844919786096257,Account E
+SS0266,2026-11-06,2026-11,Bidslam,Facebook,Screen / App Demo,Bold Claim,,205,,,,,,,4.53,22.09756097560976,Account C
+SS0269,2026-11-06,2026-11,Bidslam,Facebook,Talking Head,Discovery (How Did I Not Know),,238,,,,,,,4.53,19.03361344537815,Account C
+IG0082,2026-11-06,2026-11,CutAI,Instagram,Green Screen / Photo Background,Objection (People Tell Me),,1800,44,0,18,0,62.0,0.034444444444444444,,,Account F; caption: Lots of people tell me they want (2)
+SS0158,2026-11-06,2026-11,Vertus,Instagram,Screen / App Demo,Bold Claim,,217,,,,,,,16.11,74.23963133640552,Account G
+SS0160,2026-11-06,2026-11,Vertus,Instagram,Clip Reaction,Clip Commentary,,1600,,,,,,,16.11,10.06875,Account G
+SS0267,2026-11-06,2026-11,Bidslam,Instagram,Talking Head,Untagged,,1800,,,,,,,4.53,2.5166666666666666,Account D
+SS0270,2026-11-06,2026-11,Bidslam,Instagram,Talking Head,Untagged,,1200,,,,,,,4.53,3.7750000000000004,Account D
+SS0157,2026-11-06,2026-11,Vertus,YouTube Shorts,Screen / App Demo,Bold Claim,,1300,,,,,,,16.11,12.392307692307693,Account G
+SS0159,2026-11-06,2026-11,Vertus,YouTube Shorts,Clip Reaction,Clip Commentary,,3700,,,,,,,16.11,4.354054054054054,Account G
+SS0268,2026-11-06,2026-11,Bidslam,YouTube Shorts,Talking Head,Discovery (How Did I Not Know),,1000,,,,,,,4.53,4.53,Account E
+IG0081,2026-11-07,2026-11,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,2300,42,0,13,0,55.0,0.02391304347826087,,,Account F; caption: This art must be delicately performed (2)
+SS0154,2026-11-07,2026-11,Vertus,Instagram,Clip Reaction,Clip Commentary,,2000,,,,,,,16.11,8.055,Account G
+SS0156,2026-11-07,2026-11,Vertus,Instagram,Clip Reaction,Clip Commentary,,13500,,,,,,,16.11,1.1933333333333334,Account G
+SS0153,2026-11-07,2026-11,Vertus,YouTube Shorts,Talking Head,Untagged,,1000,,,,,,,16.11,16.11,Account G
+SS0155,2026-11-07,2026-11,Vertus,YouTube Shorts,Clip Reaction,Clip Commentary,,1500,,,,,,,16.11,10.74,Account G
+IG0080,2026-11-08,2026-11,CutAI,Instagram,Green Screen / Photo Background,Tips / Value,,14400,323,0,372,0,695.0,0.04826388888888889,,,Account F; caption: You can't say you want some aura
+SS0150,2026-11-08,2026-11,Vertus,Instagram,Talking Head,Untagged,,2200,,,,,,,16.11,7.322727272727272,Account G
+SS0152,2026-11-08,2026-11,Vertus,Instagram,Clip Reaction,Clip Commentary,,3900,,,,,,,16.11,4.13076923076923,Account G
+SS0149,2026-11-08,2026-11,Vertus,YouTube Shorts,Talking Head,Untagged,,1600,,,,,,,16.11,10.06875,Account G
+SS0151,2026-11-08,2026-11,Vertus,YouTube Shorts,Clip Reaction,Clip Commentary,,1300,,,,,,,16.11,12.392307692307693,Account G
+IG0079,2026-11-09,2026-11,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,535,10,0,0,0,10.0,0.018691588785046728,,,Account F; caption: This is a new type of art than
+SS0146,2026-11-09,2026-11,Vertus,Instagram,Clip Reaction,Clip Commentary,,2000,,,,,,,16.11,8.055,Account G
+SS0148,2026-11-09,2026-11,Vertus,Instagram,Clip Reaction,Tips / Value,,2500,,,,,,,16.11,6.444,Account G
+SS0145,2026-11-09,2026-11,Vertus,YouTube Shorts,Clip Reaction,Clip Commentary,,1000,,,,,,,16.11,16.11,Account G
+SS0147,2026-11-09,2026-11,Vertus,YouTube Shorts,Clip Reaction,Tips / Value,,1300,,,,,,,16.11,12.392307692307693,Account G
+IG0078,2026-11-10,2026-11,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,1400,25,0,9,0,34.0,0.024285714285714285,,,Account F; caption: Having the clean esthetic online
+SS0142,2026-11-10,2026-11,Vertus,Instagram,Clip Reaction,Clip Commentary,,2000,,,,,,,16.11,8.055,Account G
+SS0144,2026-11-10,2026-11,Vertus,Instagram,Talking Head,Tips / Value,,2600,,,,,,,16.11,6.196153846153846,Account G
+SS0141,2026-11-10,2026-11,Vertus,YouTube Shorts,Screen / App Demo,Clip Commentary,,1000,,,,,,,16.11,16.11,Account G
+SS0143,2026-11-10,2026-11,Vertus,YouTube Shorts,Talking Head,Tips / Value,,1600,,,,,,,16.11,10.06875,Account G
+IG0077,2026-11-11,2026-11,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,13200,298,0,363,0,661.0,0.05007575757575758,,,Account F; caption: This art must be done correctly
+SS0138,2026-11-11,2026-11,Vertus,Instagram,Clip Reaction,Clip Commentary,,1600,,,,,,,16.11,10.06875,Account G
+SS0140,2026-11-11,2026-11,Vertus,Instagram,Clip Reaction,Clip Commentary,,11300,,,,,,,16.11,1.4256637168141593,Account G
+SS0137,2026-11-11,2026-11,Vertus,YouTube Shorts,Clip Reaction,Clip Commentary,,1000,,,,,,,16.11,16.11,Account G
+SS0139,2026-11-11,2026-11,Vertus,YouTube Shorts,Clip Reaction,Clip Commentary,,1200,,,,,,,16.11,13.424999999999999,Account G
+IG0076,2026-11-12,2026-11,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,2600,61,0,26,0,87.0,0.03346153846153846,,,Account F; caption: Having a crazy online presence
+IG0075,2026-11-13,2026-11,CutAI,Instagram,Green Screen / Photo Background,Objection (People Tell Me),,665,13,0,1,0,14.0,0.021052631578947368,,,Account F; caption: I keep hearing that people want
+SS0134,2026-11-13,2026-11,Vertus,Instagram,Clip Reaction,Clip Commentary,,1100,,,,,,,16.11,14.645454545454545,Account G
+SS0136,2026-11-13,2026-11,Vertus,Instagram,Talking Head,Clip Commentary,,1700,,,,,,,16.11,9.476470588235294,Account G
+SS0133,2026-11-13,2026-11,Vertus,YouTube Shorts,Clip Reaction,Clip Commentary,,1200,,,,,,,16.11,13.424999999999999,Account G
+SS0135,2026-11-13,2026-11,Vertus,YouTube Shorts,Screen / App Demo,Tips / Value,,1100,,,,,,,16.11,14.645454545454545,Account G
+IG0074,2026-11-14,2026-11,CutAI,Instagram,Green Screen / Photo Background,Tips / Value,,2800,88,0,48,0,136.0,0.04857142857142857,,,Account F; caption: To have aura online you must
+IG0073,2026-11-15,2026-11,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,2800,45,1,15,0,61.0,0.021785714285714287,,,Account F; caption: Having a recognizable personality
+SS0264,2026-11-15,2026-11,TRAK,Instagram,Talking Head,Question / Relatable,,247,,,,,,,9.83,39.797570850202426,Account H
+SS0263,2026-11-15,2026-11,TRAK,YouTube Shorts,Talking Head,Question / Relatable,,1100,,,,,,,9.83,8.936363636363636,Account I
+IG0072,2026-11-16,2026-11,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,1800,50,0,36,0,86.0,0.04777777777777778,,,Account F; caption: This art must be perfected if you
+SS0130,2026-11-16,2026-11,Vertus,Instagram,Clip Reaction,Tips / Value,,2200,,,,,,,16.11,7.322727272727272,Account G
+SS0132,2026-11-16,2026-11,Vertus,Instagram,Talking Head,Untagged,,1300,,,,,,,16.11,12.392307692307693,Account G
+SS0262,2026-11-16,2026-11,TRAK,Instagram,Talking Head,Story / POV,,164,,,,,,,9.83,59.9390243902439,Account H
+SS0129,2026-11-16,2026-11,Vertus,YouTube Shorts,Clip Reaction,Tips / Value,,1200,,,,,,,16.11,13.424999999999999,Account G
+SS0131,2026-11-16,2026-11,Vertus,YouTube Shorts,Talking Head,Question / Relatable,,4400,,,,,,,16.11,3.661363636363636,Account G
+SS0261,2026-11-16,2026-11,TRAK,YouTube Shorts,Talking Head,Story / POV,,1100,,,,,,,9.83,8.936363636363636,Account I
+IG0071,2026-11-17,2026-11,CutAI,Instagram,Green Screen / Photo Background,Objection (People Tell Me),,2200,39,2,15,0,56.0,0.025454545454545455,,,Account F; caption: I'm telling all my friends to perfect
+SS0260,2026-11-17,2026-11,TRAK,Instagram,Talking Head,Untagged,,156,,,,,,,9.83,63.01282051282052,Account H
+SS0259,2026-11-17,2026-11,TRAK,YouTube Shorts,Talking Head,Ranking / Debate,,1300,,,,,,,9.83,7.561538461538461,Account I
+IG0070,2026-11-18,2026-11,CutAI,Instagram,Green Screen / Photo Background,Objection (People Tell Me),,1900,46,0,27,0,73.0,0.038421052631578946,,,Account F; caption: I keep explaining to people that
+SS0258,2026-11-18,2026-11,TRAK,Instagram,Talking Head,Ranking / Debate,,181,,,,,,,9.83,54.309392265193374,Account H
+SS0257,2026-11-18,2026-11,TRAK,YouTube Shorts,Talking Head,Untagged,,1300,,,,,,,9.83,7.561538461538461,Account I
+SS0115,2026-11-19,2026-11,Stella,Facebook,Screen / App Demo,Tips / Value,,342,,,,,,,17.36,50.76023391812865,Account J
+IG0069,2026-11-19,2026-11,CutAI,Instagram,Green Screen / Photo Background,Tips / Value,,6100,126,0,112,0,238.0,0.03901639344262295,,,"Account F; caption: This is a high value skill, having"
+SS0116,2026-11-19,2026-11,Stella,Instagram,Screen / App Demo,Tips / Value,,190,,,,,,,17.36,91.36842105263158,Account K
+SS0114,2026-11-19,2026-11,Stella,YouTube Shorts,Talking Head,Tips / Value,,1100,,,,,,,17.36,15.781818181818181,Account K
+SS0112,2026-11-21,2026-11,Stella,Facebook,Skit / Story,Story / POV,,256,,,,,,,17.36,67.8125,Account J
+IG0067,2026-11-21,2026-11,CutAI,Instagram,Green Screen / Photo Background,Tips / Value,,47200,1500,6,854,0,2360.0,0.05,,,Account F; caption: You can't give away too much info
+IG0068,2026-11-21,2026-11,CutAI,Instagram,Green Screen / Photo Background,Objection (People Tell Me),,913,7,0,4,0,11.0,0.012048192771084338,,,"Account F; caption: I'm telling you, you almost definitely"
+SS0113,2026-11-21,2026-11,Stella,Instagram,Skit / Story,Story / POV,,194,,,,,,,17.36,89.48453608247422,Account K
+SS0256,2026-11-21,2026-11,TRAK,Instagram,Talking Head,Story / POV,,5200,,,,,,,9.83,1.8903846153846153,Account H
+SS0111,2026-11-21,2026-11,Stella,YouTube Shorts,Skit / Story,Story / POV,,1200,,,,,,,17.36,14.466666666666665,Account K
+SS0255,2026-11-21,2026-11,TRAK,YouTube Shorts,Talking Head,Story / POV,,1700,,,,,,,9.83,5.7823529411764705,Account I
+IG0065,2026-11-22,2026-11,CutAI,Instagram,Screen / App Demo,Untagged,,198,2,0,0,0,2.0,0.010101010101010102,,,Account F; caption: These creators post 20 times a day
+IG0066,2026-11-22,2026-11,CutAI,Instagram,Green Screen / Photo Background,Tips / Value,,1500,33,0,11,0,44.0,0.029333333333333333,,,Account F; caption: Never reveal too much about
+SS0254,2026-11-22,2026-11,TRAK,Instagram,Talking Head,Ranking / Debate,,1400,,,,,,,9.83,7.021428571428571,Account H
+SS0253,2026-11-22,2026-11,TRAK,YouTube Shorts,Talking Head,Question / Relatable,,1200,,,,,,,9.83,8.191666666666666,Account I
+SS0060,2026-11-23,2026-11,MadeThis,Facebook,Talking Head,Untagged,,295,,,,,,,16.2,54.91525423728813,Account L
+SS0109,2026-11-23,2026-11,Stella,Facebook,Talking Head,Story / POV,,66,,,,,,,17.36,263.030303030303,Account M
+IG0063,2026-11-23,2026-11,CutAI,Instagram,Green Screen / Photo Background,Myth-Bust (It's Easy),,1600,9,0,2,0,11.0,0.006875,,,"Account F; caption: You have enough time, you just"
+IG0064,2026-11-23,2026-11,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,2800,107,1,70,0,178.0,0.06357142857142857,,,Account F; caption: Having aura online is one of the
+SS0110,2026-11-23,2026-11,Stella,Instagram,Talking Head,Story / POV,,169,,,,,,,17.36,102.72189349112426,Account K
+SS0252,2026-11-23,2026-11,TRAK,Instagram,Talking Head,Story / POV,,2500,,,,,,,9.83,3.932,Account H
+SS0108,2026-11-23,2026-11,Stella,YouTube Shorts,Talking Head,Story / POV,,1200,,,,,,,17.36,14.466666666666665,Account K
+SS0251,2026-11-23,2026-11,TRAK,YouTube Shorts,Talking Head,Story / POV,,1400,,,,,,,9.83,7.021428571428571,Account I
+SS0059,2026-11-24,2026-11,MadeThis,Facebook,Talking Head,Myth-Bust (It's Easy),,306,,,,,,,16.2,52.94117647058823,Account L
+SS0107,2026-11-24,2026-11,Stella,Facebook,Skit / Story,Story / POV,,259,,,,,,,17.36,67.02702702702702,Account M
+IG0062,2026-11-24,2026-11,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,1500,27,0,12,0,39.0,0.026,,,Account F; caption: Soo you want aura online but
+SS0250,2026-11-24,2026-11,TRAK,Instagram,Tier List / Ranking,Ranking / Debate,,1700,,,,,,,9.83,5.7823529411764705,Account H
+SS0106,2026-11-24,2026-11,Stella,YouTube Shorts,Skit / Story,Story / POV,,1300,,,,,,,17.36,13.353846153846154,Account K
+SS0249,2026-11-24,2026-11,TRAK,YouTube Shorts,Tier List / Ranking,Ranking / Debate,,1500,,,,,,,9.83,6.553333333333334,Account I
+SS0057,2026-11-25,2026-11,MadeThis,Facebook,Talking Head,Myth-Bust (It's Easy),,69,,,,,,,16.2,234.78260869565216,Account L
+SS0105,2026-11-25,2026-11,Stella,Facebook,Talking Head,Untagged,,220,,,,,,,17.36,78.9090909090909,Account M
+IG0061,2026-11-25,2026-11,CutAI,Instagram,Green Screen / Photo Background,Tips / Value,,1400,13,0,2,0,15.0,0.010714285714285714,,,Account F; caption: Gotta be selective around here
+SS0058,2026-11-25,2026-11,MadeThis,Instagram,Talking Head,Myth-Bust (It's Easy),,276,,,,,,,16.2,58.69565217391304,Account N
+SS0248,2026-11-25,2026-11,TRAK,Instagram,Tier List / Ranking,Ranking / Debate,,1700,,,,,,,9.83,5.7823529411764705,Account H
+SS0056,2026-11-25,2026-11,MadeThis,YouTube Shorts,Talking Head,Myth-Bust (It's Easy),,5,,,,,,,16.2,3239.9999999999995,Account N
+SS0104,2026-11-25,2026-11,Stella,YouTube Shorts,Talking Head,Untagged,,250,,,,,,,17.36,69.44,Account K
+SS0055,2026-11-26,2026-11,MadeThis,Facebook,Screen / App Demo,Myth-Bust (It's Easy),,510,,,,,,,16.2,31.76470588235294,Account L
+SS0103,2026-11-26,2026-11,Stella,Facebook,Skit / Story,Story / POV,,234,,,,,,,17.36,74.18803418803418,Account M
+IG0059,2026-11-26,2026-11,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,1700,41,0,33,0,74.0,0.04352941176470588,,,Account F; caption: This art must be delicately performed
+IG0060,2026-11-26,2026-11,CutAI,Instagram,Screen / App Demo,Myth-Bust (It's Easy),,1300,14,0,0,0,14.0,0.010769230769230769,,,Account F; caption: Editing should never hold you back
+SS0246,2026-11-26,2026-11,TRAK,Instagram,Tier List / Ranking,Ranking / Debate,,4100,,,,,,,9.83,2.397560975609756,Account H
+SS0247,2026-11-26,2026-11,TRAK,Instagram,Talking Head,Bold Claim,,2500,,,,,,,9.83,3.932,Account H
+SS0054,2026-11-26,2026-11,MadeThis,YouTube Shorts,Talking Head,Myth-Bust (It's Easy),,4,,,,,,,16.2,4050.0,Account N
+SS0102,2026-11-26,2026-11,Stella,YouTube Shorts,Skit / Story,Story / POV,,3000,,,,,,,17.36,5.786666666666666,Account K
+SS0244,2026-11-26,2026-11,TRAK,YouTube Shorts,Tier List / Ranking,Question / Relatable,,1400,,,,,,,9.83,7.021428571428571,Account I
+SS0245,2026-11-26,2026-11,TRAK,YouTube Shorts,Talking Head,Bold Claim,,1700,,,,,,,9.83,5.7823529411764705,Account I
+SS0052,2026-11-27,2026-11,MadeThis,Facebook,Screen / App Demo,Myth-Bust (It's Easy),,174,,,,,,,16.2,93.10344827586206,Account L
+SS0101,2026-11-27,2026-11,Stella,Facebook,Skit / Story,Story / POV,,264,,,,,,,17.36,65.75757575757575,Account M
+IG0057,2026-11-27,2026-11,CutAI,Instagram,Green Screen / Photo Background,Tips / Value,,1500,11,0,1,0,12.0,0.008,,,Account F; caption: Gotta be optimizing ur life fr
+IG0058,2026-11-27,2026-11,CutAI,Instagram,Green Screen / Photo Background,Myth-Bust (It's Easy),,5300,112,0,109,0,221.0,0.04169811320754717,,,Account F; caption: It's not too difficult to get a presence
+SS0053,2026-11-27,2026-11,MadeThis,Instagram,Screen / App Demo,Myth-Bust (It's Easy),,1500,,,,,,,16.2,10.799999999999999,Account N
+SS0243,2026-11-27,2026-11,TRAK,Instagram,Tier List / Ranking,Bold Claim,,2700,,,,,,,9.83,3.640740740740741,Account H
+SS0051,2026-11-27,2026-11,MadeThis,YouTube Shorts,Screen / App Demo,Untagged,,6,,,,,,,16.2,2699.9999999999995,Account N
+SS0100,2026-11-27,2026-11,Stella,YouTube Shorts,Skit / Story,Story / POV,,591,,,,,,,17.36,29.373942470389167,Account K
+SS0242,2026-11-27,2026-11,TRAK,YouTube Shorts,Tier List / Ranking,Bold Claim,,1100,,,,,,,9.83,8.936363636363636,Account I
+SS0050,2026-11-28,2026-11,MadeThis,Facebook,Screen / App Demo,Myth-Bust (It's Easy),,5900,,,,,,,16.2,2.7457627118644066,Account L
+SS0099,2026-11-28,2026-11,Stella,Facebook,Skit / Story,Story / POV,,242,,,,,,,17.36,71.73553719008265,Account M
+IG0055,2026-11-28,2026-11,CutAI,Instagram,Talking Head,Ranking / Debate,,1500,14,0,14,0,28.0,0.018666666666666668,,,Account F; caption: These might be hot takes haha
+IG0056,2026-11-28,2026-11,CutAI,Instagram,Green Screen / Photo Background,Objection (People Tell Me),,1800,55,0,42,0,97.0,0.05388888888888889,,,Account F; caption: A lot of people have told me they
+SS0237,2026-11-28,2026-11,TRAK,Instagram,Tier List / Ranking,Ranking / Debate,,1900,,,,,,,9.83,5.173684210526315,Account H
+SS0241,2026-11-28,2026-11,TRAK,Instagram,Tier List / Ranking,Bold Claim,,2500,,,,,,,9.83,3.932,Account H
+SS0049,2026-11-28,2026-11,MadeThis,YouTube Shorts,Screen / App Demo,Myth-Bust (It's Easy),,1200,,,,,,,16.2,13.5,Account N
+SS0098,2026-11-28,2026-11,Stella,YouTube Shorts,Skit / Story,Story / POV,,1400,,,,,,,17.36,12.4,Account K
+SS0236,2026-11-28,2026-11,TRAK,YouTube Shorts,Tier List / Ranking,Ranking / Debate,,1500,,,,,,,9.83,6.553333333333334,Account I
+SS0238,2026-11-28,2026-11,TRAK,YouTube Shorts,Tier List / Ranking,Untagged,,1600,,,,,,,9.83,6.14375,Account I
+SS0240,2026-11-28,2026-11,TRAK,YouTube Shorts,Tier List / Ranking,Bold Claim,,1700,,,,,,,9.83,5.7823529411764705,Account I
+SS0047,2026-11-29,2026-11,MadeThis,Facebook,Screen / App Demo,Myth-Bust (It's Easy),,312,,,,,,,16.2,51.92307692307692,Account L
+IG0054,2026-11-29,2026-11,CutAI,Instagram,Green Screen / Photo Background,Tips / Value,,2100,33,0,25,0,58.0,0.02761904761904762,,,Account F; caption: It's best not to give away too much
+SS0048,2026-11-29,2026-11,MadeThis,Instagram,Screen / App Demo,Myth-Bust (It's Easy),,1600,,,,,,,16.2,10.125,Account N
+SS0233,2026-11-29,2026-11,TRAK,Instagram,Talking Head,Bold Claim,,2000,,,,,,,9.83,4.915,Account H
+SS0235,2026-11-29,2026-11,TRAK,Instagram,Tier List / Ranking,Bold Claim,,2100,,,,,,,9.83,4.680952380952381,Account H
+SS0046,2026-11-29,2026-11,MadeThis,YouTube Shorts,Screen / App Demo,Untagged,,1200,,,,,,,16.2,13.5,Account N
+SS0232,2026-11-29,2026-11,TRAK,YouTube Shorts,Talking Head,Bold Claim,,1300,,,,,,,9.83,7.561538461538461,Account I
+SS0234,2026-11-29,2026-11,TRAK,YouTube Shorts,Tier List / Ranking,Bold Claim,,1100,,,,,,,9.83,8.936363636363636,Account I
+SS0045,2026-11-30,2026-11,MadeThis,Facebook,Talking Head,Tips / Value,,143,,,,,,,16.2,113.28671328671328,Account L
+SS0097,2026-11-30,2026-11,Stella,Facebook,Talking Head,Tips / Value,,327,,,,,,,17.36,53.088685015290515,Account M
+SS0230,2026-11-30,2026-11,TRAK,Instagram,Talking Head,Story / POV,,1800,,,,,,,9.83,5.461111111111111,Account H
+SS0044,2026-11-30,2026-11,MadeThis,YouTube Shorts,Screen / App Demo,Tips / Value,,9,,,,,,,16.2,1799.9999999999998,Account N
+SS0096,2026-11-30,2026-11,Stella,YouTube Shorts,Talking Head,Tips / Value,,1200,,,,,,,17.36,14.466666666666665,Account K
+SS0229,2026-11-30,2026-11,TRAK,YouTube Shorts,Talking Head,Story / POV,,1200,,,,,,,9.83,8.191666666666666,Account I
+SS0231,2026-11-30,2026-11,TRAK,YouTube Shorts,Tier List / Ranking,Bold Claim,,1400,,,,,,,9.83,7.021428571428571,Account I
+SS0043,2026-12-01,2026-12,MadeThis,Facebook,Talking Head,Untagged,,120,,,,,,,16.2,134.99999999999997,Account L
+SS0095,2026-12-01,2026-12,Stella,Facebook,Talking Head,Ranking / Debate,,217,,,,,,,17.36,80.0,Account M
+IG0052,2026-12-01,2026-12,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,1600,28,0,14,0,42.0,0.02625,,,Account F; caption: The art of a mysterious instagram
+IG0053,2026-12-01,2026-12,CutAI,Instagram,Green Screen / Photo Background,Discovery (How Did I Not Know),,1400,3,0,4,0,7.0,0.005,,,"Account F; caption: I did not expect this, was crazy"
+SS0226,2026-12-01,2026-12,TRAK,Instagram,Tier List / Ranking,Ranking / Debate,,1700,,,,,,,9.83,5.7823529411764705,Account H
+SS0228,2026-12-01,2026-12,TRAK,Instagram,Talking Head,Bold Claim,,2300,,,,,,,9.83,4.27391304347826,Account H
+SS0042,2026-12-01,2026-12,MadeThis,YouTube Shorts,Talking Head,Untagged,,2,,,,,,,16.2,8100.0,Account N
+SS0094,2026-12-01,2026-12,Stella,YouTube Shorts,Talking Head,Ranking / Debate,,2500,,,,,,,17.36,6.944,Account K
+SS0225,2026-12-01,2026-12,TRAK,YouTube Shorts,Tier List / Ranking,Ranking / Debate,,10,,,,,,,9.83,983.0,Account I
+SS0227,2026-12-01,2026-12,TRAK,YouTube Shorts,Talking Head,Bold Claim,,1300,,,,,,,9.83,7.561538461538461,Account I
+SS0041,2026-12-02,2026-12,MadeThis,Facebook,Screen / App Demo,Myth-Bust (It's Easy),,118,,,,,,,16.2,137.28813559322035,Account L
+SS0093,2026-12-02,2026-12,Stella,Facebook,Skit / Story,Story / POV,,241,,,,,,,17.36,72.03319502074689,Account M
+IG0050,2026-12-02,2026-12,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,1700,39,0,30,0,69.0,0.04058823529411765,,,Account F; caption: A clean instagram has so much
+IG0051,2026-12-02,2026-12,CutAI,Instagram,Talking Head,Ranking / Debate,,2000,20,4,0,0,24.0,0.012,,,Account F; caption: These are just what works best takes
+SS0222,2026-12-02,2026-12,TRAK,Instagram,Talking Head,Bold Claim,,1900,,,,,,,9.83,5.173684210526315,Account H
+SS0224,2026-12-02,2026-12,TRAK,Instagram,Talking Head,Story / POV,,2900,,,,,,,9.83,3.389655172413793,Account H
+SS0040,2026-12-02,2026-12,MadeThis,YouTube Shorts,Screen / App Demo,Myth-Bust (It's Easy),,67,,,,,,,16.2,241.7910447761194,Account N
+SS0092,2026-12-02,2026-12,Stella,YouTube Shorts,Skit / Story,Story / POV,,1300,,,,,,,17.36,13.353846153846154,Account K
+SS0221,2026-12-02,2026-12,TRAK,YouTube Shorts,Talking Head,Bold Claim,,1200,,,,,,,9.83,8.191666666666666,Account I
+SS0223,2026-12-02,2026-12,TRAK,YouTube Shorts,Talking Head,Story / POV,,1600,,,,,,,9.83,6.14375,Account I
+SS0038,2026-12-03,2026-12,MadeThis,Facebook,Screen / App Demo,Myth-Bust (It's Easy),,270,,,,,,,16.2,60.0,Account L
+SS0091,2026-12-03,2026-12,Stella,Facebook,Talking Head,Untagged,,237,,,,,,,17.36,73.24894514767932,Account M
+IG0048,2026-12-03,2026-12,CutAI,Instagram,Green Screen / Photo Background,Objection (People Tell Me),,5300,172,1,157,0,330.0,0.062264150943396226,,,Account F; caption: Lots of people tell me they want
+IG0049,2026-12-03,2026-12,CutAI,Instagram,Talking Head,Ranking / Debate,,3100,20,4,3,0,27.0,0.008709677419354838,,,Account F; caption: Good better best for a bunch
+SS0039,2026-12-03,2026-12,MadeThis,Instagram,Screen / App Demo,Myth-Bust (It's Easy),,1600,,,,,,,16.2,10.125,Account N
+SS0218,2026-12-03,2026-12,TRAK,Instagram,Tier List / Ranking,Ranking / Debate,,2700,,,,,,,9.83,3.640740740740741,Account H
+SS0220,2026-12-03,2026-12,TRAK,Instagram,Tier List / Ranking,Bold Claim,,2500,,,,,,,9.83,3.932,Account H
+SS0037,2026-12-03,2026-12,MadeThis,YouTube Shorts,Screen / App Demo,Myth-Bust (It's Easy),,87,,,,,,,16.2,186.20689655172413,Account N
+SS0090,2026-12-03,2026-12,Stella,YouTube Shorts,Talking Head,Untagged,,1200,,,,,,,17.36,14.466666666666665,Account K
+SS0217,2026-12-03,2026-12,TRAK,YouTube Shorts,Tier List / Ranking,Ranking / Debate,,1400,,,,,,,9.83,7.021428571428571,Account I
+SS0219,2026-12-03,2026-12,TRAK,YouTube Shorts,Tier List / Ranking,Bold Claim,,3300,,,,,,,9.83,2.978787878787879,Account I
+SS0035,2026-12-04,2026-12,MadeThis,Facebook,Screen / App Demo,Myth-Bust (It's Easy),,179,,,,,,,16.2,90.5027932960894,Account L
+SS0089,2026-12-04,2026-12,Stella,Facebook,Talking Head,Bold Claim,,210,,,,,,,17.36,82.66666666666667,Account M
+IG0046,2026-12-04,2026-12,CutAI,Instagram,Green Screen / Photo Background,Objection (People Tell Me),,26100,546,4,410,0,960.0,0.0367816091954023,,,Account F; caption: People always are telling me they
+IG0047,2026-12-04,2026-12,CutAI,Instagram,Talking Head,Objection (People Tell Me),,1500,6,0,0,0,6.0,0.004,,,Account F; caption: Some people call these takes
+SS0036,2026-12-04,2026-12,MadeThis,Instagram,Screen / App Demo,Myth-Bust (It's Easy),,1400,,,,,,,16.2,11.571428571428571,Account N
+SS0214,2026-12-04,2026-12,TRAK,Instagram,Tier List / Ranking,Discovery (How Did I Not Know),,1700,,,,,,,9.83,5.7823529411764705,Account H
+SS0216,2026-12-04,2026-12,TRAK,Instagram,Talking Head,Discovery (How Did I Not Know),,1900,,,,,,,9.83,5.173684210526315,Account H
+SS0034,2026-12-04,2026-12,MadeThis,YouTube Shorts,Screen / App Demo,Myth-Bust (It's Easy),,4,,,,,,,16.2,4050.0,Account N
+SS0088,2026-12-04,2026-12,Stella,YouTube Shorts,Talking Head,Bold Claim,,1300,,,,,,,17.36,13.353846153846154,Account K
+SS0213,2026-12-04,2026-12,TRAK,YouTube Shorts,Tier List / Ranking,Discovery (How Did I Not Know),,1100,,,,,,,9.83,8.936363636363636,Account I
+SS0215,2026-12-04,2026-12,TRAK,YouTube Shorts,Talking Head,Discovery (How Did I Not Know),,1300,,,,,,,9.83,7.561538461538461,Account I
+SS0030,2026-12-05,2026-12,MadeThis,Facebook,Screen / App Demo,Myth-Bust (It's Easy),,465,,,,,,,16.2,34.83870967741935,Account L
+SS0032,2026-12-05,2026-12,MadeThis,Facebook,Screen / App Demo,Myth-Bust (It's Easy),,141,,,,,,,16.2,114.8936170212766,Account L
+SS0087,2026-12-05,2026-12,Stella,Facebook,Talking Head,Question / Relatable,,3500,,,,,,,17.36,4.96,Account M
+IG0044,2026-12-05,2026-12,CutAI,Instagram,Talking Head,Ranking / Debate,,2200,14,0,7,0,21.0,0.009545454545454546,,,Account F; caption: These are just my opinions on
+IG0045,2026-12-05,2026-12,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,8300,153,0,164,0,317.0,0.03819277108433735,,,Account F; caption: Not everyone can have aura online
+SS0210,2026-12-05,2026-12,TRAK,Instagram,Talking Head,Untagged,,2100,,,,,,,9.83,4.680952380952381,Account H
+SS0212,2026-12-05,2026-12,TRAK,Instagram,Tier List / Ranking,Ranking / Debate,,2200,,,,,,,9.83,4.468181818181818,Account H
+SS0031,2026-12-05,2026-12,MadeThis,YouTube Shorts,Screen / App Demo,Myth-Bust (It's Easy),,2,,,,,,,16.2,8100.0,Account N
+SS0086,2026-12-05,2026-12,Stella,YouTube Shorts,Talking Head,Question / Relatable,,1200,,,,,,,17.36,14.466666666666665,Account K
+SS0209,2026-12-05,2026-12,TRAK,YouTube Shorts,Talking Head,Untagged,,1100,,,,,,,9.83,8.936363636363636,Account I
+SS0211,2026-12-05,2026-12,TRAK,YouTube Shorts,Tier List / Ranking,Ranking / Debate,,4,,,,,,,9.83,2457.5,Account I
+SS0029,2026-12-06,2026-12,MadeThis,Facebook,Talking Head,Myth-Bust (It's Easy),,351,,,,,,,16.2,46.153846153846146,Account L
+IG0042,2026-12-06,2026-12,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,2200,67,0,52,0,119.0,0.05409090909090909,,,"Account F; caption: Its a delicate art, it must be"
+IG0043,2026-12-06,2026-12,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,3200,15,0,8,0,23.0,0.0071875,,,Account F; caption: Energy is one of the most important
+SS0206,2026-12-06,2026-12,TRAK,Instagram,Tier List / Ranking,Ranking / Debate,,1700,,,,,,,9.83,5.7823529411764705,Account H
+SS0208,2026-12-06,2026-12,TRAK,Instagram,Tier List / Ranking,Ranking / Debate,,1800,,,,,,,9.83,5.461111111111111,Account H
+SS0028,2026-12-06,2026-12,MadeThis,YouTube Shorts,Screen / App Demo,Myth-Bust (It's Easy),,101,,,,,,,16.2,160.3960396039604,Account N
+SS0205,2026-12-06,2026-12,TRAK,YouTube Shorts,Tier List / Ranking,Ranking / Debate,,906,,,,,,,9.83,10.849889624724062,Account I
+SS0207,2026-12-06,2026-12,TRAK,YouTube Shorts,Tier List / Ranking,Ranking / Debate,,1000,,,,,,,9.83,9.83,Account I
+SS0027,2026-12-07,2026-12,MadeThis,Facebook,Talking Head,Myth-Bust (It's Easy),,291,,,,,,,16.2,55.6701030927835,Account L
+SS0085,2026-12-07,2026-12,Stella,Facebook,Talking Head,Ranking / Debate,,213,,,,,,,17.36,81.50234741784038,Account M
+IG0040,2026-12-07,2026-12,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,1700,27,0,14,0,41.0,0.02411764705882353,,,"Account F; caption: This art isn't easy, but it is rewarding"
+IG0041,2026-12-07,2026-12,CutAI,Instagram,Talking Head,Ranking / Debate,,1900,40,0,2,0,42.0,0.022105263157894735,,,Account F; caption: These are just my humble opinions
+SS0026,2026-12-07,2026-12,MadeThis,YouTube Shorts,Talking Head,Myth-Bust (It's Easy),,5900,,,,,,,16.2,2.7457627118644066,Account N
+SS0084,2026-12-07,2026-12,Stella,YouTube Shorts,Talking Head,Ranking / Debate,,1900,,,,,,,17.36,9.136842105263156,Account K
+SS0024,2026-12-08,2026-12,MadeThis,Facebook,Screen / App Demo,Myth-Bust (It's Easy),,247,,,,,,,16.2,65.58704453441295,Account L
+SS0082,2026-12-08,2026-12,Stella,Facebook,Tier List / Ranking,Ranking / Debate,,69,,,,,,,17.36,251.59420289855072,Account M
+IG0038,2026-12-08,2026-12,CutAI,Instagram,Talking Head,Ranking / Debate,,12000,117,12,8,0,137.0,0.011416666666666667,,,Account F; caption: These are my real takes #cutai
+IG0039,2026-12-08,2026-12,CutAI,Instagram,Green Screen / Photo Background,Tips / Value,,3000,155,0,88,0,243.0,0.081,,,"Account F; caption: Try this art for a while, i bet you"
+SS0025,2026-12-08,2026-12,MadeThis,Instagram,Screen / App Demo,Myth-Bust (It's Easy),,1300,,,,,,,16.2,12.461538461538462,Account N
+SS0083,2026-12-08,2026-12,Stella,Instagram,Tier List / Ranking,Ranking / Debate,,1800,,,,,,,17.36,9.644444444444444,Account K
+SS0023,2026-12-08,2026-12,MadeThis,YouTube Shorts,Screen / App Demo,Myth-Bust (It's Easy),,5,,,,,,,16.2,3239.9999999999995,Account N
+SS0081,2026-12-08,2026-12,Stella,YouTube Shorts,Tier List / Ranking,Ranking / Debate,,3800,,,,,,,17.36,4.568421052631578,Account K
+SS0021,2026-12-09,2026-12,MadeThis,Facebook,Talking Head,Myth-Bust (It's Easy),,238,,,,,,,16.2,68.0672268907563,Account L
+SS0080,2026-12-09,2026-12,Stella,Facebook,Talking Head,Untagged,,5400,,,,,,,17.36,3.214814814814815,Account M
+IG0036,2026-12-09,2026-12,CutAI,Instagram,Talking Head,Ranking / Debate,,1900,23,0,50,0,73.0,0.038421052631578946,,,Account F; caption: Some simple takes for yall
+IG0037,2026-12-09,2026-12,CutAI,Instagram,Green Screen / Photo Background,Tips / Value,,1700,49,0,22,0,71.0,0.04176470588235294,,,Account F; caption: You can't put half effort into this
+SS0022,2026-12-09,2026-12,MadeThis,Instagram,Talking Head,Myth-Bust (It's Easy),,1300,,,,,,,16.2,12.461538461538462,Account N
+SS0020,2026-12-09,2026-12,MadeThis,YouTube Shorts,Screen / App Demo,Myth-Bust (It's Easy),,4,,,,,,,16.2,4050.0,Account N
+SS0079,2026-12-09,2026-12,Stella,YouTube Shorts,Talking Head,Untagged,,1200,,,,,,,17.36,14.466666666666665,Account K
+SS0019,2026-12-10,2026-12,MadeThis,Facebook,Screen / App Demo,Untagged,,277,,,,,,,16.2,58.48375451263538,Account L
+SS0078,2026-12-10,2026-12,Stella,Facebook,Talking Head,Untagged,,264,,,,,,,17.36,65.75757575757575,Account M
+IG0031,2026-12-10,2026-12,CutAI,Instagram,Green Screen / Photo Background,Discovery (How Did I Not Know),,54,1,1,0,0,2.0,0.037037037037037035,,,Account F; caption: How have I never heard of this
+IG0032,2026-12-10,2026-12,CutAI,Instagram,Screen / App Demo,Bold Claim,,1300,57,0,7,0,64.0,0.04923076923076923,,,Account F; caption: A simple hobby like video editing (2)
+IG0033,2026-12-10,2026-12,CutAI,Instagram,Talking Head,Ranking / Debate,,1600,26,2,2,0,30.0,0.01875,,,Account F; caption: I have some hot takes for sure
+IG0034,2026-12-10,2026-12,CutAI,Instagram,Talking Head,Ranking / Debate,,38,2,0,0,0,2.0,0.05263157894736842,,,Account F; caption: The answer probably surprises
+IG0035,2026-12-10,2026-12,CutAI,Instagram,Green Screen / Photo Background,Myth-Bust (It's Easy),,305,2,1,0,0,3.0,0.009836065573770493,,,Account F; caption: You might want to rethink using
+IG0111,2026-12-10,2026-12,Telemed,Instagram,Screen / App Demo,Untagged,,149,3,0,1,0,4.0,0.026845637583892617,21.4,143.6241610738255,Account O; caption: The gold rush that exists right now
+SS0128,2026-12-10,2026-12,Vertus,Instagram,Talking Head,Bold Claim,,1500,,,,,,,16.11,10.74,Account G
+SS0018,2026-12-10,2026-12,MadeThis,YouTube Shorts,Talking Head,Story / POV,,1,,,,,,,16.2,16200.0,Account N
+SS0077,2026-12-10,2026-12,Stella,YouTube Shorts,Talking Head,Untagged,,1300,,,,,,,17.36,13.353846153846154,Account K
+SS0127,2026-12-10,2026-12,Vertus,YouTube Shorts,Talking Head,Bold Claim,,169,,,,,,,16.11,95.32544378698223,Account G
+SS0017,2026-12-11,2026-12,MadeThis,Facebook,Screen / App Demo,Myth-Bust (It's Easy),,22000,,,,,,,16.2,0.7363636363636363,Account L
+SS0075,2026-12-11,2026-12,Stella,Facebook,Talking Head,Untagged,,66,,,,,,,17.36,263.030303030303,Account M
+IG0026,2026-12-11,2026-12,CutAI,Instagram,Screen / App Demo,Tips / Value,,1300,8,0,4,0,12.0,0.009230769230769232,,,Account F; caption: The way you edit is important
+IG0027,2026-12-11,2026-12,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,1300,10,3,1,0,14.0,0.010769230769230769,,,Account F; caption: This could be a crazy development
+IG0028,2026-12-11,2026-12,CutAI,Instagram,Talking Head,Ranking / Debate,,2300,15,7,2,0,24.0,0.010434782608695653,,,Account F; caption: Some might disagree with these takes
+IG0029,2026-12-11,2026-12,CutAI,Instagram,Green Screen / Photo Background,Tips / Value,,1800,55,2,18,0,75.0,0.041666666666666664,,,Account F; caption: You can really level up your life if
+IG0030,2026-12-11,2026-12,CutAI,Instagram,Green Screen / Photo Background,Tips / Value,,4200,133,2,92,0,227.0,0.054047619047619046,,,Account F; caption: You have to put in effort if you want
+IG0110,2026-12-11,2026-12,Telemed,Instagram,Screen / App Demo,Untagged,,184,2,0,0,0,2.0,0.010869565217391304,21.4,116.30434782608695,Account O; caption: Dropshipping and day trading are
+SS0076,2026-12-11,2026-12,Stella,Instagram,Talking Head,Untagged,,125,,,,,,,17.36,138.88,Account K
+SS0126,2026-12-11,2026-12,Vertus,Instagram,Screen / App Demo,Bold Claim,,1200,,,,,,,16.11,13.424999999999999,Account G
+SS0016,2026-12-11,2026-12,MadeThis,YouTube Shorts,Talking Head,Tips / Value,,25,,,,,,,16.2,648.0,Account N
+SS0074,2026-12-11,2026-12,Stella,YouTube Shorts,Talking Head,Untagged,,1200,,,,,,,17.36,14.466666666666665,Account K
+SS0125,2026-12-11,2026-12,Vertus,YouTube Shorts,Screen / App Demo,Bold Claim,,7,,,,,,,16.11,2301.428571428571,Account G
+SS0015,2026-12-12,2026-12,MadeThis,Facebook,Talking Head,Myth-Bust (It's Easy),,1900,,,,,,,16.2,8.526315789473683,Account L
+SS0073,2026-12-12,2026-12,Stella,Facebook,Tier List / Ranking,Ranking / Debate,,208,,,,,,,17.36,83.46153846153847,Account M
+IG0022,2026-12-12,2026-12,CutAI,Instagram,Talking Head,Ranking / Debate,,1300,17,0,1,0,18.0,0.013846153846153847,,,Account F; caption: These professions all are super hard
+IG0023,2026-12-12,2026-12,CutAI,Instagram,Talking Head,Ranking / Debate,,3400,35,4,5,0,44.0,0.012941176470588235,,,Account F; caption: Some hot takes for you guys
+IG0024,2026-12-12,2026-12,CutAI,Instagram,Green Screen / Photo Background,Tips / Value,,1300,50,0,2,0,52.0,0.04,,,Account F; caption: You can tell a lot about a person
+IG0025,2026-12-12,2026-12,CutAI,Instagram,Green Screen / Photo Background,Objection (People Tell Me),,1300,53,0,9,0,62.0,0.047692307692307694,,,Account F; caption: I often hear people say they want
+IG0109,2026-12-12,2026-12,Telemed,Instagram,Screen / App Demo,Untagged,,152,2,0,2,0,4.0,0.02631578947368421,21.4,140.78947368421052,Account O; caption: This side hustle has potential to
+SS0124,2026-12-12,2026-12,Vertus,Instagram,Talking Head,Untagged,,312,,,,,,,16.11,51.63461538461538,Account G
+SS0014,2026-12-12,2026-12,MadeThis,YouTube Shorts,Screen / App Demo,Myth-Bust (It's Easy),,59,,,,,,,16.2,274.5762711864407,Account N
+SS0072,2026-12-12,2026-12,Stella,YouTube Shorts,Tier List / Ranking,Ranking / Debate,,1200,,,,,,,17.36,14.466666666666665,Account K
+SS0123,2026-12-12,2026-12,Vertus,YouTube Shorts,Talking Head,Untagged,,156,,,,,,,16.11,103.26923076923076,Account G
+SS0012,2026-12-13,2026-12,MadeThis,Facebook,Screen / App Demo,Myth-Bust (It's Easy),,244,,,,,,,16.2,66.39344262295081,Account L
+IG0017,2026-12-13,2026-12,CutAI,Instagram,Green Screen / Photo Background,Tips / Value,,4200,182,6,48,0,236.0,0.05619047619047619,,,Account F; caption: If you seriously want to level up
+IG0018,2026-12-13,2026-12,CutAI,Instagram,Screen / App Demo,Tips / Value,,231,3,0,0,0,3.0,0.012987012987012988,,,Account F; caption: There are many ways to get a viral
+IG0019,2026-12-13,2026-12,CutAI,Instagram,Talking Head,Ranking / Debate,,3500,31,2,30,0,63.0,0.018,,,Account F; caption: I'm bringing some interesting takes
+IG0020,2026-12-13,2026-12,CutAI,Instagram,Screen / App Demo,Bold Claim,,1300,55,0,15,0,70.0,0.05384615384615385,,,Account F; caption: A simple hobby like video editing
+IG0021,2026-12-13,2026-12,CutAI,Instagram,Green Screen / Photo Background,Tips / Value,,2900,93,0,41,0,134.0,0.046206896551724136,,,Account F; caption: To build it up correctly you must
+IG0108,2026-12-13,2026-12,Telemed,Instagram,Screen / App Demo,Untagged,,1200,13,0,1,0,14.0,0.011666666666666667,21.4,17.833333333333332,Account O; caption: There are lots of sidehustles out
+SS0013,2026-12-13,2026-12,MadeThis,Instagram,Screen / App Demo,Myth-Bust (It's Easy),,1400,,,,,,,16.2,11.571428571428571,Account N
+SS0122,2026-12-13,2026-12,Vertus,Instagram,Screen / App Demo,Bold Claim,,125,,,,,,,16.11,128.88,Account G
+SS0011,2026-12-13,2026-12,MadeThis,YouTube Shorts,Screen / App Demo,Bold Claim,,2,,,,,,,16.2,8100.0,Account N
+SS0121,2026-12-13,2026-12,Vertus,YouTube Shorts,Screen / App Demo,Bold Claim,,1300,,,,,,,16.11,12.392307692307693,Account G
+SS0010,2026-12-14,2026-12,MadeThis,Facebook,Talking Head,Tips / Value,,245,,,,,,,16.2,66.12244897959184,Account L
+SS0071,2026-12-14,2026-12,Stella,Facebook,Talking Head,Untagged,,200,,,,,,,17.36,86.8,Account M
+IG0012,2026-12-14,2026-12,CutAI,Instagram,Screen / App Demo,Bold Claim,,382,3,0,0,0,3.0,0.007853403141361256,,,Account F; caption: We MIGHT be cooked as video editors
+IG0013,2026-12-14,2026-12,CutAI,Instagram,Green Screen / Photo Background,Tips / Value,,1400,99,1,20,0,120.0,0.08571428571428572,,,Account F; caption: This can add so many benefits to
+IG0014,2026-12-14,2026-12,CutAI,Instagram,Green Screen / Photo Background,Tips / Value,,1200,8,1,3,0,12.0,0.01,,,Account F; caption: Strong creator habits can make
+IG0015,2026-12-14,2026-12,CutAI,Instagram,Talking Head,Ranking / Debate,,9600,83,9,35,0,127.0,0.013229166666666667,,,Account F; caption: I'm back again with some simple takes
+IG0016,2026-12-14,2026-12,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,1200,35,0,12,0,47.0,0.03916666666666667,,,Account F; caption: Adding some mystery to your life
+IG0107,2026-12-14,2026-12,Telemed,Instagram,Green Screen / Photo Background,Untagged,,1500,25,0,2,0,27.0,0.018,21.4,14.266666666666666,Account O; caption: This can be the silent way you up
+SS0120,2026-12-14,2026-12,Vertus,Instagram,Screen / App Demo,Bold Claim,,210,,,,,,,16.11,76.71428571428571,Account G
+SS0009,2026-12-14,2026-12,MadeThis,YouTube Shorts,Talking Head,Tips / Value,,4,,,,,,,16.2,4050.0,Account N
+SS0070,2026-12-14,2026-12,Stella,YouTube Shorts,Talking Head,Untagged,,1300,,,,,,,17.36,13.353846153846154,Account K
+SS0119,2026-12-14,2026-12,Vertus,YouTube Shorts,Screen / App Demo,Bold Claim,,1200,,,,,,,16.11,13.424999999999999,Account G
+SS0007,2026-12-15,2026-12,MadeThis,Facebook,Screen / App Demo,Untagged,,104,,,,,,,16.2,155.76923076923077,Account L
+SS0067,2026-12-15,2026-12,Stella,Facebook,Talking Head,Question / Relatable,,208,,,,,,,17.36,83.46153846153847,Account M
+SS0068,2026-12-15,2026-12,Stella,Facebook,Talking Head,Question / Relatable,,138,,,,,,,17.36,125.79710144927536,Account M
+IG0008,2026-12-15,2026-12,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,1300,66,0,30,0,96.0,0.07384615384615385,,,Account F; caption: Having some mystery in your life
+IG0009,2026-12-15,2026-12,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,1500,46,0,5,0,51.0,0.034,,,Account F; caption: A hobby can tell you a lot about
+IG0010,2026-12-15,2026-12,CutAI,Instagram,Talking Head,Objection (People Tell Me),,9100,53,3,6,0,62.0,0.006813186813186814,,,Account F; caption: Lots of people ask me my opinion
+IG0011,2026-12-15,2026-12,CutAI,Instagram,Green Screen / Photo Background,Myth-Bust (It's Easy),,603,2,0,1,0,3.0,0.004975124378109453,,,Account F; caption: Pretty simple if you ask me
+IG0106,2026-12-15,2026-12,Telemed,Instagram,Screen / App Demo,Untagged,,382,1,0,0,0,1.0,0.002617801047120419,21.4,56.02094240837696,Account O; caption: This business model could seriously
+SS0008,2026-12-15,2026-12,MadeThis,Instagram,Screen / App Demo,Untagged,,1200,,,,,,,16.2,13.5,Account N
+SS0118,2026-12-15,2026-12,Vertus,Instagram,Talking Head,Bold Claim,,404,,,,,,,16.11,39.87623762376238,Account G
+SS0006,2026-12-15,2026-12,MadeThis,YouTube Shorts,Talking Head,Bold Claim,,1,,,,,,,16.2,16200.0,Account N
+SS0066,2026-12-15,2026-12,Stella,YouTube Shorts,Talking Head,Question / Relatable,,1200,,,,,,,17.36,14.466666666666665,Account K
+SS0117,2026-12-15,2026-12,Vertus,YouTube Shorts,Talking Head,Bold Claim,,1300,,,,,,,16.11,12.392307692307693,Account G
+SS0004,2026-12-16,2026-12,MadeThis,Facebook,Talking Head,Story / POV,,270,,,,,,,16.2,60.0,Account L
+SS0065,2026-12-16,2026-12,Stella,Facebook,Tier List / Ranking,Ranking / Debate,,1200,,,,,,,17.36,14.466666666666665,Account M
+IG0005,2026-12-16,2026-12,CutAI,Instagram,Talking Head,Ranking / Debate,,73700,320,19,30,0,369.0,0.005006784260515604,,,Account F; caption: Some fresh takes on these key life
+IG0006,2026-12-16,2026-12,CutAI,Instagram,Talking Head,Untagged,,1400,7,0,1,0,8.0,0.005714285714285714,,,Account F; caption: I was so ready to decline that off
+IG0007,2026-12-16,2026-12,CutAI,Instagram,Green Screen / Photo Background,Tips / Value,,1200,20,0,2,0,22.0,0.018333333333333333,,,Account F; caption: Don't reveal too much about you
+IG0105,2026-12-16,2026-12,Telemed,Instagram,Screen / App Demo,Untagged,,360,2,0,1,0,3.0,0.008333333333333333,21.4,59.444444444444436,Account O; caption: This might be an overlooked business
+SS0005,2026-12-16,2026-12,MadeThis,Instagram,Talking Head,Untagged,,1100,,,,,,,16.2,14.727272727272727,Account N
+SS0003,2026-12-16,2026-12,MadeThis,YouTube Shorts,Talking Head,Story / POV,,36,,,,,,,16.2,449.99999999999994,Account N
+SS0064,2026-12-16,2026-12,Stella,YouTube Shorts,Tier List / Ranking,Ranking / Debate,,1,,,,,,,17.36,17360.0,Account K
+SS0062,2026-12-17,2026-12,Stella,Facebook,Skit / Story,Question / Relatable,,273,,,,,,,17.36,63.58974358974359,Account M
+IG0001,2026-12-17,2026-12,CutAI,Instagram,Screen / App Demo,Myth-Bust (It's Easy),,971,5,0,1,0,6.0,0.006179196704428424,,,Account F; caption: Hardly anyone still edits by hand
+IG0002,2026-12-17,2026-12,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,1500,63,0,8,0,71.0,0.04733333333333333,,,Account F; caption: A set of hobbies can show a lot
+IG0003,2026-12-17,2026-12,CutAI,Instagram,Green Screen / Photo Background,Bold Claim,,1700,53,4,11,0,68.0,0.04,,,"Account F; caption: This is a motivational one, try"
+IG0004,2026-12-17,2026-12,CutAI,Instagram,Screen / App Demo,Myth-Bust (It's Easy),,1400,15,0,0,0,15.0,0.010714285714285714,,,Account F; caption: The less time you spend editing
+SS0002,2026-12-17,2026-12,MadeThis,Instagram,Screen / App Demo,Story / POV,,1200,,,,,,,16.2,13.5,Account N
+SS0063,2026-12-17,2026-12,Stella,Instagram,Skit / Story,Question / Relatable,,140,,,,,,,17.36,124.0,Account K
+SS0001,2026-12-17,2026-12,MadeThis,YouTube Shorts,Screen / App Demo,Story / POV,,177,,,,,,,16.2,91.52542372881356,Account N
+SS0061,2026-12-17,2026-12,Stella,YouTube Shorts,Skit / Story,Story / POV,,840,,,,,,,17.36,20.666666666666668,Account K
