@@ -4,7 +4,7 @@
 
 I analyzed **957 short-form UGC ad videos** that I made for 8 brands (CutAI, Bidslam, Vertus, TRAK, MadeThis, Stella, Imaysellit and Telemed), posted across Instagram, YouTube Shorts, Facebook and TikTok. The goal was to find which **platforms, video formats and opening hooks** get the most reach. Then I shifted my production toward the winners.
 
-🔗 **Interactive dashboard:** _[Tableau Public link — add after publishing]_
+🔗 **Interactive dashboard:** [Digital Ad Performance Analysis on Tableau Public](https://public.tableau.com/app/profile/cullen.duff6213/viz/DigitalAdPerformanceAnalysis/AdPerformanceDashboard)
 
 ## Headline numbers
 | KPI | Value |
@@ -34,7 +34,7 @@ _December is partial (data through Dec 17)._
 3. **SQL:** I loaded the data into SQLite and wrote 11 queries comparing platform, format, hook and brand, plus a monthly trend, the hook mix by month, a top-videos ranking and each video vs. its platform average. → `sql/analysis.sql`
 4. **KPIs & pivots (Excel):** I built a KPI dashboard with live formulas (avg views, engagement rate, CPM) and summary tables by platform, format and hook. → `output/Ad_Performance_Analysis.xlsx`
 5. **A/B tests:** I compared each hook, format and platform against the rest using median-view lift and a Mann-Whitney U test, chosen because view counts are heavily skewed. → `AB_Tests` sheet
-6. **Tableau:** I built an interactive dashboard of views over time, hook and format performance, platform and cost, and the hook mix by month, with platform, brand and date filters.
+6. **Tableau:** I built an interactive dashboard that tracks weekly views by platform, median views by hook type, format and platform, and cost per 1,000 views by brand.
 
 ## Repo contents
 ```
@@ -43,6 +43,7 @@ sql/schema.sql, analysis.sql     table definition + analysis queries
 scripts/build.py                 cleaning → SQLite → A/B tests → Excel/Tableau exports
 output/Ad_Performance_Analysis.xlsx
 tableau/videos_tableau.csv       Tableau data source
+tableau/Ad Performance Dashboard.twbx   Tableau workbook (open in Tableau Public)
 images/                          charts used above
 ```
 Re-run everything with `pip install pandas scipy openpyxl` and then `python scripts/build.py`.
