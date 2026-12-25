@@ -715,7 +715,7 @@ IG0068,2026-11-21,2026-11,AI video editor,Instagram,Account F,Green Screen / Pho
 CP0111,2026-11-21,2026-11,Wellness assistant,YouTube Shorts,Account K,Skit / Story,Story / POV,,1200,,,,,,
 CP0255,2026-11-21,2026-11,Fitness app,YouTube Shorts,Account I,Talking Head,Story / POV,,1700,,,,,,
 CP0254,2026-11-22,2026-11,Fitness app,Instagram,Account H,Talking Head,Ranking / Debate,,1400,,,,,,
-IG0065,2026-11-22,2026-11,AI video editor,Instagram,Account F,Screen / App Demo,Untagged,,198,2,0,0,0,2.0,0.010101010101010102
+IG0065,2026-11-22,2026-11,AI video editor,Instagram,Account F,Screen / App Demo,Bold Claim,,198,2,0,0,0,2.0,0.010101010101010102
 IG0066,2026-11-22,2026-11,AI video editor,Instagram,Account F,Green Screen / Photo Background,Tips / Value,,1500,33,0,11,0,44.0,0.029333333333333333
 CP0253,2026-11-22,2026-11,Fitness app,YouTube Shorts,Account I,Talking Head,Question / Relatable,,1200,,,,,,
 CP0060,2026-11-23,2026-11,Online business builder,Facebook,Account L,Talking Head,Untagged,,295,,,,,,
@@ -821,7 +821,7 @@ CP0036,2026-12-04,2026-12,Online business builder,Instagram,Account N,Screen / A
 CP0214,2026-12-04,2026-12,Fitness app,Instagram,Account H,Tier List / Ranking,Discovery (How Did I Not Know),,1700,,,,,,
 CP0216,2026-12-04,2026-12,Fitness app,Instagram,Account H,Talking Head,Discovery (How Did I Not Know),,1900,,,,,,
 IG0046,2026-12-04,2026-12,AI video editor,Instagram,Account F,Green Screen / Photo Background,Objection (People Tell Me),,26100,546,4,410,0,960.0,0.0367816091954023
-IG0047,2026-12-04,2026-12,AI video editor,Instagram,Account F,Talking Head,Objection (People Tell Me),,1500,6,0,0,0,6.0,0.004
+IG0047,2026-12-04,2026-12,AI video editor,Instagram,Account F,Talking Head,Ranking / Debate,,1500,6,0,0,0,6.0,0.004
 CP0034,2026-12-04,2026-12,Online business builder,YouTube Shorts,Account N,Screen / App Demo,Myth-Bust (It's Easy),,4,,,,,,
 CP0088,2026-12-04,2026-12,Wellness assistant,YouTube Shorts,Account K,Talking Head,Bold Claim,,1300,,,,,,
 CP0213,2026-12-04,2026-12,Fitness app,YouTube Shorts,Account I,Tier List / Ranking,Discovery (How Did I Not Know),,1100,,,,,,
@@ -874,7 +874,7 @@ IG0032,2026-12-10,2026-12,AI video editor,Instagram,Account F,Screen / App Demo,
 IG0033,2026-12-10,2026-12,AI video editor,Instagram,Account F,Talking Head,Ranking / Debate,,1600,26,2,2,0,30.0,0.01875
 IG0034,2026-12-10,2026-12,AI video editor,Instagram,Account F,Talking Head,Ranking / Debate,,38,2,0,0,0,2.0,0.05263157894736842
 IG0035,2026-12-10,2026-12,AI video editor,Instagram,Account F,Green Screen / Photo Background,Myth-Bust (It's Easy),,305,2,1,0,0,3.0,0.009836065573770493
-IG0111,2026-12-10,2026-12,Telehealth program,Instagram,Account O,Screen / App Demo,Untagged,,149,3,0,1,0,4.0,0.026845637583892617
+IG0111,2026-12-10,2026-12,Telehealth program,Instagram,Account O,Screen / App Demo,Bold Claim,,149,3,0,1,0,4.0,0.026845637583892617
 CP0018,2026-12-10,2026-12,Online business builder,YouTube Shorts,Account N,Talking Head,Story / POV,,1,,,,,,
 CP0077,2026-12-10,2026-12,Wellness assistant,YouTube Shorts,Account K,Talking Head,Untagged,,1300,,,,,,
 CP0127,2026-12-10,2026-12,Tech app,YouTube Shorts,Account G,Talking Head,Bold Claim,,169,,,,,,
@@ -885,9 +885,9 @@ CP0126,2026-12-11,2026-12,Tech app,Instagram,Account G,Screen / App Demo,Bold Cl
 IG0026,2026-12-11,2026-12,AI video editor,Instagram,Account F,Screen / App Demo,Tips / Value,,1300,8,0,4,0,12.0,0.009230769230769232
 IG0027,2026-12-11,2026-12,AI video editor,Instagram,Account F,Green Screen / Photo Background,Bold Claim,,1300,10,3,1,0,14.0,0.010769230769230769
 IG0028,2026-12-11,2026-12,AI video editor,Instagram,Account F,Talking Head,Ranking / Debate,,2300,15,7,2,0,24.0,0.010434782608695653
-IG0029,2026-12-11,2026-12,AI video editor,Instagram,Account F,Green Screen / Photo Background,Tips / Value,,1800,55,2,18,0,75.0,0.041666666666666664
+IG0029,2026-12-11,2026-12,AI video editor,Instagram,Account F,Green Screen / Photo Background,Bold Claim,,1800,55,2,18,0,75.0,0.041666666666666664
 IG0030,2026-12-11,2026-12,AI video editor,Instagram,Account F,Green Screen / Photo Background,Tips / Value,,4200,133,2,92,0,227.0,0.054047619047619046
-IG0110,2026-12-11,2026-12,Telehealth program,Instagram,Account O,Screen / App Demo,Untagged,,184,2,0,0,0,2.0,0.010869565217391304
+IG0110,2026-12-11,2026-12,Telehealth program,Instagram,Account O,Screen / App Demo,Bold Claim,,184,2,0,0,0,2.0,0.010869565217391304
 CP0016,2026-12-11,2026-12,Online business builder,YouTube Shorts,Account N,Talking Head,Tips / Value,,25,,,,,,
 CP0074,2026-12-11,2026-12,Wellness assistant,YouTube Shorts,Account K,Talking Head,Untagged,,1200,,,,,,
 CP0125,2026-12-11,2026-12,Tech app,YouTube Shorts,Account G,Screen / App Demo,Bold Claim,,7,,,,,,
@@ -896,9 +896,9 @@ CP0073,2026-12-12,2026-12,Wellness assistant,Facebook,Account M,Tier List / Rank
 CP0124,2026-12-12,2026-12,Tech app,Instagram,Account G,Talking Head,Untagged,,312,,,,,,
 IG0022,2026-12-12,2026-12,AI video editor,Instagram,Account F,Talking Head,Ranking / Debate,,1300,17,0,1,0,18.0,0.013846153846153847
 IG0023,2026-12-12,2026-12,AI video editor,Instagram,Account F,Talking Head,Ranking / Debate,,3400,35,4,5,0,44.0,0.012941176470588235
-IG0024,2026-12-12,2026-12,AI video editor,Instagram,Account F,Green Screen / Photo Background,Tips / Value,,1300,50,0,2,0,52.0,0.04
+IG0024,2026-12-12,2026-12,AI video editor,Instagram,Account F,Green Screen / Photo Background,Bold Claim,,1300,50,0,2,0,52.0,0.04
 IG0025,2026-12-12,2026-12,AI video editor,Instagram,Account F,Green Screen / Photo Background,Objection (People Tell Me),,1300,53,0,9,0,62.0,0.047692307692307694
-IG0109,2026-12-12,2026-12,Telehealth program,Instagram,Account O,Screen / App Demo,Untagged,,152,2,0,2,0,4.0,0.02631578947368421
+IG0109,2026-12-12,2026-12,Telehealth program,Instagram,Account O,Screen / App Demo,Bold Claim,,152,2,0,2,0,4.0,0.02631578947368421
 CP0014,2026-12-12,2026-12,Online business builder,YouTube Shorts,Account N,Screen / App Demo,Myth-Bust (It's Easy),,59,,,,,,
 CP0072,2026-12-12,2026-12,Wellness assistant,YouTube Shorts,Account K,Tier List / Ranking,Ranking / Debate,,1200,,,,,,
 CP0123,2026-12-12,2026-12,Tech app,YouTube Shorts,Account G,Talking Head,Untagged,,156,,,,,,
@@ -910,18 +910,18 @@ IG0018,2026-12-13,2026-12,AI video editor,Instagram,Account F,Screen / App Demo,
 IG0019,2026-12-13,2026-12,AI video editor,Instagram,Account F,Talking Head,Ranking / Debate,,3500,31,2,30,0,63.0,0.018
 IG0020,2026-12-13,2026-12,AI video editor,Instagram,Account F,Screen / App Demo,Bold Claim,,1300,55,0,15,0,70.0,0.05384615384615385
 IG0021,2026-12-13,2026-12,AI video editor,Instagram,Account F,Green Screen / Photo Background,Tips / Value,,2900,93,0,41,0,134.0,0.046206896551724136
-IG0108,2026-12-13,2026-12,Telehealth program,Instagram,Account O,Screen / App Demo,Untagged,,1200,13,0,1,0,14.0,0.011666666666666667
+IG0108,2026-12-13,2026-12,Telehealth program,Instagram,Account O,Screen / App Demo,Bold Claim,,1200,13,0,1,0,14.0,0.011666666666666667
 CP0011,2026-12-13,2026-12,Online business builder,YouTube Shorts,Account N,Screen / App Demo,Bold Claim,,2,,,,,,
 CP0121,2026-12-13,2026-12,Tech app,YouTube Shorts,Account G,Screen / App Demo,Bold Claim,,1300,,,,,,
 CP0010,2026-12-14,2026-12,Online business builder,Facebook,Account L,Talking Head,Tips / Value,,245,,,,,,
 CP0071,2026-12-14,2026-12,Wellness assistant,Facebook,Account M,Talking Head,Untagged,,200,,,,,,
 CP0120,2026-12-14,2026-12,Tech app,Instagram,Account G,Screen / App Demo,Bold Claim,,210,,,,,,
 IG0012,2026-12-14,2026-12,AI video editor,Instagram,Account F,Screen / App Demo,Bold Claim,,382,3,0,0,0,3.0,0.007853403141361256
-IG0013,2026-12-14,2026-12,AI video editor,Instagram,Account F,Green Screen / Photo Background,Tips / Value,,1400,99,1,20,0,120.0,0.08571428571428572
-IG0014,2026-12-14,2026-12,AI video editor,Instagram,Account F,Green Screen / Photo Background,Tips / Value,,1200,8,1,3,0,12.0,0.01
+IG0013,2026-12-14,2026-12,AI video editor,Instagram,Account F,Green Screen / Photo Background,Bold Claim,,1400,99,1,20,0,120.0,0.08571428571428572
+IG0014,2026-12-14,2026-12,AI video editor,Instagram,Account F,Green Screen / Photo Background,Bold Claim,,1200,8,1,3,0,12.0,0.01
 IG0015,2026-12-14,2026-12,AI video editor,Instagram,Account F,Talking Head,Ranking / Debate,,9600,83,9,35,0,127.0,0.013229166666666667
 IG0016,2026-12-14,2026-12,AI video editor,Instagram,Account F,Green Screen / Photo Background,Bold Claim,,1200,35,0,12,0,47.0,0.03916666666666667
-IG0107,2026-12-14,2026-12,Telehealth program,Instagram,Account O,Green Screen / Photo Background,Untagged,,1500,25,0,2,0,27.0,0.018
+IG0107,2026-12-14,2026-12,Telehealth program,Instagram,Account O,Green Screen / Photo Background,Bold Claim,,1500,25,0,2,0,27.0,0.018
 CP0009,2026-12-14,2026-12,Online business builder,YouTube Shorts,Account N,Talking Head,Tips / Value,,4,,,,,,
 CP0070,2026-12-14,2026-12,Wellness assistant,YouTube Shorts,Account K,Talking Head,Untagged,,1300,,,,,,
 CP0119,2026-12-14,2026-12,Tech app,YouTube Shorts,Account G,Screen / App Demo,Bold Claim,,1200,,,,,,
@@ -934,7 +934,7 @@ IG0008,2026-12-15,2026-12,AI video editor,Instagram,Account F,Green Screen / Pho
 IG0009,2026-12-15,2026-12,AI video editor,Instagram,Account F,Green Screen / Photo Background,Bold Claim,,1500,46,0,5,0,51.0,0.034
 IG0010,2026-12-15,2026-12,AI video editor,Instagram,Account F,Talking Head,Objection (People Tell Me),,9100,53,3,6,0,62.0,0.006813186813186814
 IG0011,2026-12-15,2026-12,AI video editor,Instagram,Account F,Green Screen / Photo Background,Myth-Bust (It's Easy),,603,2,0,1,0,3.0,0.004975124378109453
-IG0106,2026-12-15,2026-12,Telehealth program,Instagram,Account O,Screen / App Demo,Untagged,,382,1,0,0,0,1.0,0.002617801047120419
+IG0106,2026-12-15,2026-12,Telehealth program,Instagram,Account O,Screen / App Demo,Bold Claim,,382,1,0,0,0,1.0,0.002617801047120419
 CP0006,2026-12-15,2026-12,Online business builder,YouTube Shorts,Account N,Talking Head,Bold Claim,,1,,,,,,
 CP0066,2026-12-15,2026-12,Wellness assistant,YouTube Shorts,Account K,Talking Head,Question / Relatable,,1200,,,,,,
 CP0117,2026-12-15,2026-12,Tech app,YouTube Shorts,Account G,Talking Head,Bold Claim,,1300,,,,,,
@@ -942,9 +942,9 @@ CP0004,2026-12-16,2026-12,Online business builder,Facebook,Account L,Talking Hea
 CP0065,2026-12-16,2026-12,Wellness assistant,Facebook,Account M,Tier List / Ranking,Ranking / Debate,,1200,,,,,,
 CP0005,2026-12-16,2026-12,Online business builder,Instagram,Account N,Talking Head,Untagged,,1100,,,,,,
 IG0005,2026-12-16,2026-12,AI video editor,Instagram,Account F,Talking Head,Ranking / Debate,,73700,320,19,30,0,369.0,0.005006784260515604
-IG0006,2026-12-16,2026-12,AI video editor,Instagram,Account F,Talking Head,Untagged,,1400,7,0,1,0,8.0,0.005714285714285714
+IG0006,2026-12-16,2026-12,AI video editor,Instagram,Account F,Talking Head,Story / POV,,1400,7,0,1,0,8.0,0.005714285714285714
 IG0007,2026-12-16,2026-12,AI video editor,Instagram,Account F,Green Screen / Photo Background,Tips / Value,,1200,20,0,2,0,22.0,0.018333333333333333
-IG0105,2026-12-16,2026-12,Telehealth program,Instagram,Account O,Screen / App Demo,Untagged,,360,2,0,1,0,3.0,0.008333333333333333
+IG0105,2026-12-16,2026-12,Telehealth program,Instagram,Account O,Screen / App Demo,Bold Claim,,360,2,0,1,0,3.0,0.008333333333333333
 CP0003,2026-12-16,2026-12,Online business builder,YouTube Shorts,Account N,Talking Head,Story / POV,,36,,,,,,
 CP0064,2026-12-16,2026-12,Wellness assistant,YouTube Shorts,Account K,Tier List / Ranking,Ranking / Debate,,1,,,,,,
 CP0062,2026-12-17,2026-12,Wellness assistant,Facebook,Account M,Skit / Story,Question / Relatable,,273,,,,,,

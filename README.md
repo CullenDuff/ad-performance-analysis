@@ -15,6 +15,15 @@ I make short-form video ads for brands. This project analyzes **957 of those vid
 | Median views per video | 935 |
 | Engagement rate (111 Instagram videos with engagement data) | 3.2% |
 
+## What I found
+1. **A few hits carry the total.** The top 9 videos (1%) brought in 32% of all views.
+2. **The best platform depends on the product.** For the tech app, a typical YouTube Short gets 1,250 views and a typical Instagram video 239. For the selling platform it flips: 1,500 on Instagram, 967 on YouTube.
+3. **Clip reactions are the only format that clearly wins.** They get 3.5x the views of similar videos, based on 24 videos for one product.
+4. **"How did I not know about this?" hooks do worst,** at about a third of the views of similar videos.
+
+### Why "similar videos" matters
+Compared with everything else, green screen videos seem to get 2.6x the views. But nearly all of them were made for one popular product. Compared only with videos for the same product on the same platform, the gap shrinks to 1.3x, which could be chance. Every format and hook result here uses that fairer comparison, with a 95% range and a correction for testing many groups at once. See `scripts/compare.py`.
+
 ## Views by platform and month
 ![Median views by platform](images/views_by_platform.png)
 ![Total views by month](images/views_by_month.png)
@@ -35,20 +44,25 @@ _December is partial (through Dec 17)._
 1. **Collect:** per-video stats from a creator campaign dashboard and the Instagram professional dashboard, in `data/raw/`.
 2. **Clean:** 1,025 raw rows become 957. The script parses counts like "12.3K", drops 59 posts with zero views and removes 9 duplicates.
 3. **Query:** SQLite queries compare platform, format, hook and product, and track the monthly trend.
-4. **Report:** an Excel workbook with live KPI formulas, summary tables and the query results.
+4. **Compare:** each platform, format and hook against similar videos.
+5. **Report:** an Excel workbook with live KPI formulas, summary tables and the query results.
 
 ```
 data/raw/            raw exports (anonymized)
 data/                cleaned dataset and relative campaign costs
 sql/                 schema and analysis queries
 scripts/build.py     runs the whole pipeline
+scripts/compare.py   like-for-like comparisons
+tests/               checks on the data and the math
 output/              Excel workbook
 tableau/             Tableau data source
 ```
 
-Run it with `pip install -r requirements.txt`, then `python scripts/build.py`.
+Run it with `pip install -r requirements.txt`, then `python scripts/build.py`. Check it with `pytest`.
+
+**Adding data:** drop a new CSV into `data/raw/` and run the build again. The dataset, workbook, comparisons and charts all update. If a video is already there, the newest file wins.
 
 ## Limitations
 - Most posts only report views. Engagement is available for 111 Instagram videos.
 - Hook and format labels come from captions, so they are judgment calls.
-- The group comparisons in the workbook are not adjusted for product or platform. A format used mostly for one popular product will look better than it is.
+- This is past data, not a controlled experiment. Matching by product and platform removes the biggest bias, but not every one (posting date, for example).
