@@ -8,10 +8,9 @@ Steps
  1. Clean: merge raw exports, standardise names, parse "12.3K" style numbers,
     drop duplicates / rows without views, compute engagement.
  2. SQL: load into SQLite (output/ad_performance.db) and run sql/analysis.sql.
- 3. A/B: compare each hook type and format against the rest (Mann-Whitney U,
-    because view counts are heavily skewed) and the top two head to head.
+ 3. Compare: each platform, format and hook against similar videos (compare.py).
  4. Excel: output/Ad_Performance_Analysis.xlsx (clean data table, KPI sheet with
-    live formulas, summary tables, SQL results, A/B results).
+    live formulas, summary tables, SQL results, comparisons).
  5. Tableau: tableau/videos_tableau.csv (one row per video, ready to connect).
  6. Charts: images/*.png for the README.
 """
@@ -24,12 +23,13 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
-from scipy.stats import mannwhitneyu
 from openpyxl import Workbook
 from openpyxl.chart import BarChart, LineChart, Reference
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
 from openpyxl.worksheet.table import Table, TableStyleInfo
+
+from compare import fair_comparisons
 
 ROOT = Path(__file__).resolve().parent.parent
 COLUMNS = ["video_id", "post_date", "product", "platform", "account", "format", "hook_type",
@@ -122,6 +122,11 @@ def clean(df: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
         df[col] = df[col].fillna(0)
     df[COUNT_COLS] = df[COUNT_COLS].astype("int64")
 
+    # A video in more than one export keeps the row from the newest file
+    before = len(df)
+    df = df[df["video_id"].isna() | ~df["video_id"].duplicated(keep="last")]
+    log["replaced_by_newer_export"] = before - len(df)
+
     before = len(df)
     df = df.drop_duplicates(subset=["post_date", "product", "platform", "views", "likes"])
     log["dropped_duplicates"] = before - len(df)
@@ -162,51 +167,11 @@ def run_sql(df: pd.DataFrame, db_path: Path) -> dict[str, pd.DataFrame]:
     return results
 
 
-def ab_tests(df: pd.DataFrame, min_n: int = 3) -> pd.DataFrame:
-    """Each group vs everything else, plus the top two groups head to head."""
-    rows = []
-    for dim in ("hook_type", "format", "platform"):
-        counts = df[dim].value_counts()
-        groups = [g for g in counts.index if counts[g] >= min_n]
-        for g in groups:
-            a, b = df[df[dim] == g], df[df[dim] != g]
-            if len(b) < min_n:
-                continue
-            rows.append(_compare(dim, g, "All others", a, b))
-        ranked = sorted(groups, key=lambda g: df.loc[df[dim] == g, "views"].median(), reverse=True)
-        if len(ranked) >= 2:
-            a, b = df[df[dim] == ranked[0]], df[df[dim] == ranked[1]]
-            rows.append(_compare(dim, ranked[0], ranked[1], a, b))
-    out = pd.DataFrame(rows)
-    return out.sort_values(["dimension", "view_lift_pct"], ascending=[True, False]) if len(out) else out
-
-
-def _eng(d):
-    d = d[d["engagements"].notna()]
-    return round(d["engagements"].sum() / d["views"].sum(), 4) if len(d) else None
-
-
-def _compare(dim, name_a, name_b, a, b):
-    p_views = mannwhitneyu(a["views"], b["views"], alternative="two-sided").pvalue
-    ea, eb = a["engagement_rate"].dropna(), b["engagement_rate"].dropna()
-    p_eng = mannwhitneyu(ea, eb, alternative="two-sided").pvalue if len(ea) >= 3 and len(eb) >= 3 else None
-    med_a, med_b = a["views"].median(), b["views"].median()
-    return {
-        "dimension": dim, "variant_a": name_a, "variant_b": name_b,
-        "n_a": len(a), "n_b": len(b),
-        "median_views_a": round(med_a), "median_views_b": round(med_b),
-        "view_lift_pct": round((med_a / med_b - 1) * 100, 1) if med_b else None,
-        "eng_rate_a": _eng(a), "eng_rate_b": _eng(b),
-        "p_value_views": round(p_views, 4), "p_value_eng_rate": round(p_eng, 4) if p_eng is not None else None,
-        "significant_95": "Yes" if p_views < 0.05 else "No",
-    }
-
-
 # ---------- Excel ----------
 HEADER_FILL = PatternFill("solid", fgColor="1F3A5F")
 HEADER_FONT = Font(bold=True, color="FFFFFF")
 TITLE_FONT = Font(bold=True, size=14)
-PCT_COLS = {"engagement_rate", "share_rate", "eng_rate_a", "eng_rate_b", "share_of_month"}
+PCT_COLS = {"engagement_rate", "share_rate", "share_of_month"}
 INDEX_COLS = {"cost_index"}
 
 
@@ -224,7 +189,7 @@ def _write_df(ws, df, start_row=1, start_col=1, table_name=None):
                 c.number_format = "0.00%"
             elif col in INDEX_COLS:
                 c.number_format = '0.0"x"'
-            elif isinstance(val, (int, float)) and col not in ("p_value_views", "p_value_eng_rate"):
+            elif isinstance(val, (int, float)):
                 c.number_format = "#,##0"
     if table_name and len(df):
         ref = f"{get_column_letter(start_col)}{start_row}:{get_column_letter(start_col + len(df.columns) - 1)}{start_row + len(df)}"
@@ -263,7 +228,7 @@ def _bar_chart(ws, title, cat_col, val_col, first_row, last_row, anchor, y_title
     ws.add_chart(ch, anchor)
 
 
-def build_excel(df, sql_results, ab, log, path: Path):
+def build_excel(df, sql_results, comparisons, log, path: Path):
     wb = Workbook()
 
     ws = wb.active
@@ -277,13 +242,13 @@ def build_excel(df, sql_results, ab, log, path: Path):
         ("KPI_Dashboard - headline KPIs + platform / format / hook summaries (live formulas on the Videos table)", None),
         ("Clean_Data - cleaned dataset (Excel table 'Videos'); use Insert > PivotTable on it", None),
         ("SQL_* - output of each query in sql/analysis.sql", None),
-        ("AB_Tests - hook / format / platform comparisons (Mann-Whitney U on views)", None),
+        ("Comparisons - platform / format / hook vs similar videos for the same product", None),
         ("Cleaning_Log - what was removed or fixed", None),
         ("", None),
         ("KPI definitions", Font(bold=True)),
         ("Engagement rate = (likes + comments + shares + saves) / views, only on videos with engagement data (Instagram dashboard)", None),
         ("Cost index = cost per view relative to the cheapest campaign (1.0x). Actual rates are confidential", None),
-        ("Lift = median views of A / median views of B - 1. Significant = p < 0.05", None),
+        ("Lift = median views vs similar videos (1.0 = same). Better / Worse = adjusted p < 0.05 and a 95% range that excludes 1.0", None),
     ]
     for i, (text, font) in enumerate(lines, start=1):
         c = ws.cell(row=i, column=1, value=text)
@@ -341,10 +306,13 @@ def build_excel(df, sql_results, ab, log, path: Path):
         ws = wb.create_sheet(f"SQL_{name}"[:31])
         _write_df(ws, res)
 
-    ws = wb.create_sheet("AB_Tests")
-    ws["A1"] = "Group comparisons (Mann-Whitney U, two-sided; lift on median views). Not adjusted for product or platform mix."
+    ws = wb.create_sheet("Comparisons")
+    ws["A1"] = "Median views vs similar videos (same product and platform). 1.0 = no difference; low/high = 95% range"
     ws["A1"].font = Font(bold=True, size=12)
-    _write_df(ws, ab, start_row=3)
+    _write_df(ws, comparisons, start_row=3)
+    for row in ws.iter_rows(min_row=4, min_col=6, max_col=11):
+        for c in row:
+            c.number_format = "0.0000" if c.column >= 10 else "0.00"
 
     ws = wb.create_sheet("Cleaning_Log")
     _write_df(ws, pd.DataFrame(list(log.items()), columns=["step", "rows"]))
@@ -402,18 +370,17 @@ def main():
     df.to_csv(ROOT / "data" / "videos_clean.csv", index=False)
 
     sql_results = run_sql(df, ROOT / "output" / "ad_performance.db")
-    ab = ab_tests(df)
-    build_excel(df, sql_results, ab, log, ROOT / "output" / "Ad_Performance_Analysis.xlsx")
+    comparisons = fair_comparisons(df)
+    build_excel(df, sql_results, comparisons, log, ROOT / "output" / "Ad_Performance_Analysis.xlsx")
     df.to_csv(ROOT / "tableau" / "videos_tableau.csv", index=False)
-    ab.to_csv(ROOT / "tableau" / "ab_tests.csv", index=False)
+    comparisons.to_csv(ROOT / "tableau" / "comparisons.csv", index=False)
 
     build_charts(df, ROOT / "images")
 
     print("Cleaning:", log)
     print(sql_results["kpi_overall"].to_string(index=False))
-    print("\nTop A/B results:")
-    if len(ab):
-        print(ab[ab["variant_b"] != "All others"].to_string(index=False))
+    print("\nLike-for-like comparisons:")
+    print(comparisons.to_string(index=False))
 
 
 if __name__ == "__main__":
