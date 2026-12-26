@@ -6,6 +6,11 @@ I make short-form video ads for brands. This project analyzes **957 of those vid
 
 > Client names and rates are confidential. Products are described by type, accounts are lettered, and cost is shown only relative to the cheapest campaign.
 
+## Dashboard
+[![Ad performance dashboard](images/dashboard.png)](https://public.tableau.com/app/profile/cullen.duff6213/viz/DigitalAdPerformanceAnalysis/AdPerformanceDashboard)
+
+**[Open the interactive dashboard](https://public.tableau.com/app/profile/cullen.duff6213/viz/DigitalAdPerformanceAnalysis/AdPerformanceDashboard)** on Tableau Public. It has five linked pages: click a format, product or platform to see the videos behind it, and filter by platform, product or month.
+
 ## Headline numbers
 | KPI | Value |
 |---|---|
@@ -45,7 +50,7 @@ _December is partial (through Dec 17)._
 2. **Clean:** 1,025 raw rows become 957. The script parses counts like "12.3K", drops 59 posts with zero views and removes 9 duplicates.
 3. **Query:** SQLite queries compare platform, format, hook and product, and track the monthly trend.
 4. **Compare:** each platform, format and hook against similar videos.
-5. **Report:** an Excel workbook with live KPI formulas, summary tables and the query results.
+5. **Report:** an Excel workbook with live KPI formulas, summary tables and the query results, plus the Tableau dashboard.
 
 ```
 data/raw/            raw exports (anonymized)
@@ -55,12 +60,12 @@ scripts/build.py     runs the whole pipeline
 scripts/compare.py   like-for-like comparisons
 tests/               checks on the data and the math
 output/              Excel workbook
-tableau/             Tableau data source
+tableau/             Tableau workbook and data source
 ```
 
 Run it with `pip install -r requirements.txt`, then `python scripts/build.py`. Check it with `pytest`.
 
-**Adding data:** drop a new CSV into `data/raw/` and run the build again. The dataset, workbook, comparisons and charts all update. If a video is already there, the newest file wins.
+**Adding data:** drop a new CSV into `data/raw/` and run the build again. The dataset, workbook, comparisons and charts all update. The Tableau dashboard is republished separately. If a video is already there, the newest file wins.
 
 ## Limitations
 - Most posts only report views. Engagement is available for 111 Instagram videos.
