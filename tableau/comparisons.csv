@@ -1,21 +1,21 @@
 dimension,group,videos,videos_compared,matched_groups,unadjusted_lift,lift,low,high,p_value,p_adjusted,result
-format,Clip Reaction,28,24,2,1.66,3.5,2.86,4.55,0.0005,0.0017,Better
-format,Green Screen / Photo Background,99,90,1,1.88,1.31,1.04,1.38,0.0115,0.0255,Better
-format,Tier List / Ranking,55,40,4,1.56,1.25,0.59,2.12,0.2724,0.3657,No clear difference
-format,Skit / Story,85,78,8,0.43,1.2,0.9,1.55,0.1034,0.1881,No clear difference
-format,Screen / App Demo,356,347,13,0.45,1.07,0.92,1.28,0.5367,0.565,No clear difference
-format,Talking Head,473,461,17,0.57,0.8,0.7,0.94,0.005,0.0143,Worse
-hook_type,Clip Commentary,31,23,2,1.55,3.02,2.64,4.55,0.0095,0.0237,Better
-hook_type,Myth-Bust (It's Easy),60,60,4,0.49,1.91,0.43,3.51,0.3028,0.3657,No clear difference
-hook_type,Ranking / Debate,78,76,8,1.58,1.35,0.85,1.72,0.0185,0.037,No clear difference
-hook_type,Objection (People Tell Me),10,10,1,1.87,1.23,0.87,3.79,0.2489,0.3657,No clear difference
-hook_type,Story / POV,141,134,14,0.65,1.15,0.7,1.44,0.3038,0.3657,No clear difference
-hook_type,Bold Claim,340,314,10,1.04,1.06,0.95,1.17,0.2489,0.3657,No clear difference
-hook_type,Question / Relatable,54,37,6,0.44,1.02,0.68,1.46,0.934,0.934,No clear difference
-hook_type,15-Second Promise,27,25,3,0.48,0.86,0.62,1.16,0.3108,0.3657,No clear difference
-hook_type,Tips / Value,91,69,4,1.24,0.83,0.54,1.35,0.4053,0.4503,No clear difference
-hook_type,Discovery (How Did I Not Know),79,72,3,0.27,0.43,0.24,0.98,0.0005,0.0017,Worse
-platform,Instagram,498,332,7,4.31,2.41,2.11,3.21,0.0005,0.0017,Better
-platform,YouTube Shorts,345,345,7,1.9,2.15,1.5,2.52,0.0005,0.0017,Better
-platform,Facebook,248,248,4,0.2,0.28,0.22,0.31,0.0005,0.0017,Worse
-platform,TikTok,5,5,1,0.01,0.02,0.0,0.59,0.0005,0.0017,Worse
+format,Clip Reaction,29,24,2,1.65,3.5,2.86,4.57,0.0005,0.0017,Better
+format,Green Screen / Photo Background,100,91,1,1.82,1.26,1.0,1.38,0.032,0.064,No clear difference
+format,Tier List / Ranking,55,40,4,1.56,1.25,0.59,2.0,0.2639,0.3728,No clear difference
+format,Skit / Story,86,78,8,0.45,1.2,0.89,1.53,0.1034,0.1881,No clear difference
+format,Screen / App Demo,358,349,13,0.47,1.07,0.91,1.26,0.5452,0.5739,No clear difference
+format,Talking Head,474,462,17,0.58,0.8,0.71,0.94,0.0065,0.0186,Worse
+hook_type,Clip Commentary,32,23,2,1.45,3.02,2.63,4.15,0.0105,0.0233,Better
+hook_type,Myth-Bust (It's Easy),61,61,4,0.51,1.86,0.44,3.64,0.3148,0.3728,No clear difference
+hook_type,Ranking / Debate,79,77,8,1.56,1.36,0.89,1.76,0.0095,0.0233,No clear difference
+hook_type,Objection (People Tell Me),10,10,1,1.85,1.23,0.81,3.79,0.2594,0.3728,No clear difference
+hook_type,Story / POV,142,134,14,0.69,1.15,0.66,1.43,0.2974,0.3728,No clear difference
+hook_type,Bold Claim,340,314,10,1.03,1.06,0.94,1.16,0.2884,0.3728,No clear difference
+hook_type,Question / Relatable,55,37,6,0.45,1.02,0.64,1.45,0.935,0.935,No clear difference
+hook_type,15-Second Promise,27,25,3,0.48,0.86,0.61,1.15,0.3168,0.3728,No clear difference
+hook_type,Tips / Value,92,70,4,1.22,0.83,0.55,1.27,0.3908,0.4342,No clear difference
+hook_type,Discovery (How Did I Not Know),79,72,3,0.27,0.43,0.23,0.97,0.0005,0.0017,Worse
+platform,Instagram,504,334,7,4.31,2.41,2.12,3.24,0.0005,0.0017,Better
+platform,YouTube Shorts,345,345,7,1.78,2.13,1.49,2.53,0.0005,0.0017,Better
+platform,Facebook,248,248,4,0.2,0.27,0.22,0.3,0.0005,0.0017,Worse
+platform,TikTok,5,5,1,0.01,0.02,0.0,0.61,0.0005,0.0017,Worse

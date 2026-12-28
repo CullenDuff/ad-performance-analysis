@@ -2,7 +2,7 @@
 
 **Excel · SQL (SQLite) · Python (pandas) · Tableau** | Data through Dec 27, 2026
 
-I make short-form video ads for brands. This project analyzes **1,096 of those videos** (1.88M views) made for 9 products and posted on Instagram, YouTube Shorts, Facebook and TikTok, to find out which platforms, formats and opening hooks get the most reach.
+I make short-form video ads for brands. This project analyzes **1,102 of those videos** (1.91M views) made for 9 products and posted on Instagram, YouTube Shorts, Facebook and TikTok, to find out which platforms, formats and opening hooks get the most reach.
 
 > Client names and rates are confidential. Products are described by type, accounts are lettered, and cost is shown only relative to the cheapest campaign.
 
@@ -14,20 +14,20 @@ I make short-form video ads for brands. This project analyzes **1,096 of those v
 ## Headline numbers
 | KPI | Value |
 |---|---|
-| Videos analyzed | 1,096 |
-| Total views | 1.88M |
-| Average views per video | 1,716 |
+| Videos analyzed | 1,102 |
+| Total views | 1.91M |
+| Average views per video | 1,734 |
 | Median views per video | 1,000 |
-| Engagement rate (213 Instagram videos with engagement data) | 2.2% |
+| Engagement rate (219 Instagram videos with engagement data) | 2.2% |
 
 ## What I found
-1. **A few hits carry the total.** The top 11 videos (1%) brought in 34% of all views.
+1. **A few hits carry the total.** The top 11 videos (1%) brought in 33% of all views.
 2. **The best platform depends on the product.** For the tech app, a typical YouTube Short gets 1,250 views and a typical Instagram video 239. For the selling platform it flips: 1,500 on Instagram, 980 on YouTube.
-3. **Clip reactions are the clear winner among formats.** They get 3.5x the views of similar videos, based on 24 videos for one product. Green screen videos have a small edge (1.3x) and plain talking head videos trail slightly (0.8x). The green screen edge only became clear with the newest week of data, so I'm still watching it.
+3. **Clip reactions are the clear winner among formats.** They get 3.5x the views of similar videos, based on 24 videos for one product. Plain talking head videos trail slightly (0.8x). Green screen videos may have a small edge, but it isn't clear enough to call yet.
 4. **"How did I not know about this?" hooks do worst,** at less than half the views of similar videos.
 
 ### Why "similar videos" matters
-Compared with everything else, green screen videos seem to get 1.9x the views. But nearly all of them were made for one popular product. Compared only with videos for the same product on the same platform, the gap shrinks to 1.3x. Every format and hook result here uses that fairer comparison, with a 95% range and a correction for testing many groups at once. See `scripts/compare.py`.
+Compared with everything else, green screen videos seem to get 1.8x the views. But nearly all of them were made for one popular product. Compared only with videos for the same product on the same platform, the gap shrinks to 1.3x. Every format and hook result here uses that fairer comparison, with a 95% range and a correction for testing many groups at once. See `scripts/compare.py`.
 
 ## Views by platform and month
 ![Median views by platform](images/views_by_platform.png)
@@ -46,8 +46,8 @@ _December is partial (through Dec 27)._
 | Telehealth program | 13.2x (based on 7 videos) |
 
 ## How it works
-1. **Collect:** per-video stats from a creator campaign dashboard and the Instagram professional dashboard, in `data/raw/`.
-2. **Clean:** 1,183 raw rows become 1,096. The script parses counts like "12.3K", drops 59 posts with zero views, replaces 28 older rows with newer numbers and checks for duplicates.
+1. **Collect:** per-video stats from a creator campaign dashboard, the Instagram professional dashboard and YouTube channel pages, in `data/raw/`.
+2. **Clean:** 1,189 raw rows become 1,102. The script parses counts like "12.3K", drops 59 posts with zero views, replaces 28 older rows with newer numbers and checks for duplicates.
 3. **Query:** SQLite queries compare platform, format, hook and product, and track the monthly trend.
 4. **Compare:** each platform, format and hook against similar videos.
 5. **Report:** an Excel workbook with live KPI formulas, summary tables and the query results, plus the Tableau dashboard.
@@ -68,7 +68,7 @@ Run it with `pip install -r requirements.txt`, then `python scripts/build.py`. C
 **Adding data:** drop a new CSV into `data/raw/` and run the build again. The dataset, workbook, comparisons and charts all update. The Tableau dashboard is republished separately. If a video is already there, the newest file wins.
 
 ## Limitations
-- Most posts only report views. Engagement is available for 213 Instagram videos.
+- Most posts only report views. Engagement is available for 219 Instagram videos.
 - The newest posts were only hours or days old when counted, so their views were still growing.
 - YouTube's video list doesn't show dates. The 32 newest YouTube videos are dated by the matching Instagram post, since each one was posted to both within the hour.
 - Hook and format labels come from captions, so they are judgment calls.
