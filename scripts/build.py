@@ -128,7 +128,9 @@ def clean(df: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
     log["replaced_by_newer_export"] = before - len(df)
 
     before = len(df)
-    df = df.drop_duplicates(subset=["post_date", "product", "platform", "views", "likes"])
+    # Views are rounded ("1.1K"), so two videos can look alike. Only rows without an ID can be duplicates.
+    no_id = df["video_id"].isna() | (df["video_id"].astype(str).str.strip() == "")
+    df = df[~(no_id & df.duplicated(subset=["post_date", "product", "platform", "format", "views", "likes"]))]
     log["dropped_duplicates"] = before - len(df)
 
     df = df.sort_values(["post_date", "platform"]).reset_index(drop=True)
