@@ -65,7 +65,7 @@ tableau/             Tableau workbook and data source
 
 Run it with `pip install -r requirements.txt`, then `python scripts/build.py`. Check it with `pytest`.
 
-**Adding data:** drop a new CSV into `data/raw/` and run the build again. The dataset, workbook, comparisons and charts all update. The Tableau dashboard is republished separately. If a video is already there, the newest file wins.
+**Adding data:** drop a new CSV into `data/raw/` and run the build again. The dataset, workbook, comparisons and charts all update. The published Tableau dashboard reads from a Google Sheet, so its rows go in there too. If a video is already there, the newest file wins.
 
 ## Limitations
 - Most posts only report views. Engagement is available for 219 Instagram videos.
