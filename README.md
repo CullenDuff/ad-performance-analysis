@@ -9,7 +9,7 @@ I make short-form video ads for brands. This project analyzes **1,102 of those v
 ## Dashboard
 [![Ad performance dashboard](images/dashboard.png)](https://public.tableau.com/app/profile/cullen.duff6213/viz/DigitalAdPerformanceAnalysis/AdPerformanceDashboard)
 
-**[Open the interactive dashboard](https://public.tableau.com/app/profile/cullen.duff6213/viz/DigitalAdPerformanceAnalysis/AdPerformanceDashboard)** on Tableau Public. It has five linked pages: click a format, product or platform to see the videos behind it, and filter by platform, product or month. The published dashboard shows data through Dec 17; the numbers below are newer.
+**[Open the interactive dashboard](https://public.tableau.com/app/profile/cullen.duff6213/viz/DigitalAdPerformanceAnalysis/AdPerformanceDashboard)** on Tableau Public. It has five linked pages: click a format, product or platform to see the videos behind it, and filter by platform, product or month.
 
 ## Headline numbers
 | KPI | Value |
